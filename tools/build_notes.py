@@ -165,10 +165,15 @@ ASSET_V = '7'   # bump when notes.css / notes.js change so browsers do not keep 
 THEME_INIT = ("<script>(function(){try{var t=localStorage.getItem('theme');"
               "if(t==='light'||t==='dark')document.documentElement.dataset.theme=t}catch(e){}})()</script>")
 
-def page(title, body, depth, crumbs, extra_head='', extra_body='', body_class=''):
-    """depth = number of folders below notes/ (notes/index.html -> 0)."""
-    up = '../' * depth
-    site = up + '../'
+def page(title, body, depth, crumbs, extra_head='', extra_body='', body_class='', tools=False):
+    """depth = number of folders below notes/ (notes/index.html -> 0).
+    tools=True: the page lives in tools/<name>/ (depth is then the number of folders below the repo root)."""
+    if tools:
+        site = '../' * depth
+        up = site + 'notes/'
+    else:
+        up = '../' * depth
+        site = up + '../'
     crumb_html = ''.join(
         ('<span class="sep">/</span><a href="%s">%s</a>' % (e(h), e(t))) if h else
         ('<span class="sep">/</span><span class="cur">%s</span>' % e(t)) for t, h in crumbs)
@@ -445,9 +450,9 @@ def build_muscle_map():
         tq = {x['slug']: {k: x[k] for k in keys} for x in json.loads(read(tsrc))['exercises']}
         blob = json.dumps(tq, ensure_ascii=False).replace('</', '<\\/')
         frag = re.sub(r'/\*TQ\*/.*?/\*TQ\*/', lambda m: '/*TQ*/' + blob + '/*TQ*/', frag, count=1, flags=re.S)
-    write(os.path.join(NOTES, 'muscle-map', 'index.html'),
-          page('Muscle map', frag, 1, [('Muscle map', None)], body_class='musclemap'))
-    SEARCH.append(dict(u='muscle-map/index.html', t='Muscle map', p='', l='Tools', k='t',
+    write(os.path.join(ROOT, 'tools', 'muscle-map', 'index.html'),
+          page('Muscle map', frag, 2, [('Muscle map', None)], body_class='musclemap', tools=True))
+    SEARCH.append(dict(u='../tools/muscle-map/index.html', t='Muscle map', p='', l='Tools', k='t',
                        x='Interactive map of the major muscles and the main exercises that target them. chest shoulders arms back core legs pectoralis deltoid biceps triceps latissimus trapezius quadriceps hamstrings glutes calves'))
     return True
 
@@ -478,7 +483,7 @@ def build_technique():
 <h3>Regress and progress</h3><p><b>Easier:</b> {e(x['easier'])}</p><p><b>Harder:</b> {e(x['harder'])}</p>
 <div class="note warn small"><b>Safety:</b> {e(x['watch'])}</div></div></div>
 </details></article>''')
-        SEARCH.append(dict(u='technique/index.html#' + x['slug'], t=x['name'], p=x['group'], l='Exercise technique', k='t',
+        SEARCH.append(dict(u='../tools/technique/index.html#' + x['slug'], t=x['name'], p=x['group'], l='Exercise technique', k='t',
                            x=(' '.join(x['setup'] + x['steps'] + x['cues'] + [m[0] + ' ' + m[1] for m in x['mistakes']]))[:4000]))
     fw = ''.join('<li><b>%s.</b> %s</li>' % (e(a), e(b)) for a, b in d['framework'])
     chips = '<button class="chipb" type="button" data-g="" aria-pressed="true">All</button>' + ''.join(
@@ -530,8 +535,8 @@ var open=false;all.onclick=function(){open=!open;cards.forEach(function(c){if(!c
 function hash(){var id=location.hash.slice(1),c=id&&document.getElementById(id);if(c&&c.classList.contains('tqc')){c.hidden=false;c.querySelector('details').open=true;setTimeout(function(){c.scrollIntoView({block:'start'})},30)}}
 window.addEventListener('hashchange',hash);apply();hash();
 })();</script>"""
-    write(os.path.join(NOTES, 'technique', 'index.html'),
-          page('Exercise technique', body, 1, [('Exercise technique', None)], extra_head=css, extra_body=js, body_class='techpage'))
+    write(os.path.join(ROOT, 'tools', 'technique', 'index.html'),
+          page('Exercise technique', body, 2, [('Exercise technique', None)], extra_head=css, extra_body=js, body_class='techpage', tools=True))
     return True
 
 def build_index():
@@ -562,12 +567,12 @@ def build_index():
 <h2 class="sec">Available now</h2>
 <div class="cards">{''.join(cards)}</div>
 <h2 class="sec">Tools</h2>
-<div class="cards"><article class="card"><h2><a href="muscle-map/index.html">Muscle map</a></h2>
+<div class="cards"><article class="card"><h2><a href="../tools/muscle-map/index.html">Muscle map</a></h2>
 <p>Front and back views of the major muscles. Hover or tap a muscle to see its action and main exercises, or tap an exercise to see every muscle it works.</p>
-<div class="chips"><a class="chipl primary" href="muscle-map/index.html">Open the muscle map</a></div></article>
-<article class="card"><h2><a href="technique/index.html">Exercise technique</a></h2>
+<div class="chips"><a class="chipl primary" href="../tools/muscle-map/index.html">Open the muscle map</a></div></article>
+<article class="card"><h2><a href="../tools/technique/index.html">Exercise technique</a></h2>
 <p>How to do 41 exercises correctly: set-up, movement, breathing, common mistakes with fixes, coaching cues, and easier and harder options.</p>
-<div class="chips"><a class="chipl primary" href="technique/index.html">Open the technique guides</a></div></article></div>
+<div class="chips"><a class="chipl primary" href="../tools/technique/index.html">Open the technique guides</a></div></article></div>
 <h2 class="sec">Course outline <span class="mut">{have} of {len(COURSE)} lectures added, in course order</span></h2>
 <ol class="outline">{''.join(rows)}</ol></main>'''
     write(os.path.join(NOTES, 'index.html'), page('Lecture notes', body, 0, []))
