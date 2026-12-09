@@ -437,8 +437,16 @@ def build_muscle_map():
     src = os.path.join(ROOT, 'tools', 'site-sources', 'muscle-map', 'muscle-map.html')
     if not os.path.exists(src):
         return False
+    frag = read(src)
+    # Technique data for the pop-up window comes from the same JSON as the technique page.
+    tsrc = os.path.join(ROOT, 'tools', 'site-sources', 'technique', 'exercises.json')
+    if os.path.exists(tsrc):
+        keys = ('name', 'group', 'muscles', 'equip', 'setup', 'steps', 'breathe', 'mistakes', 'cues', 'easier', 'harder', 'watch')
+        tq = {x['slug']: {k: x[k] for k in keys} for x in json.loads(read(tsrc))['exercises']}
+        blob = json.dumps(tq, ensure_ascii=False).replace('</', '<\\/')
+        frag = re.sub(r'/\*TQ\*/.*?/\*TQ\*/', lambda m: '/*TQ*/' + blob + '/*TQ*/', frag, count=1, flags=re.S)
     write(os.path.join(NOTES, 'muscle-map', 'index.html'),
-          page('Muscle map', read(src), 1, [('Muscle map', None)], body_class='musclemap'))
+          page('Muscle map', frag, 1, [('Muscle map', None)], body_class='musclemap'))
     SEARCH.append(dict(u='muscle-map/index.html', t='Muscle map', p='', l='Tools', k='t',
                        x='Interactive map of the major muscles and the main exercises that target them. chest shoulders arms back core legs pectoralis deltoid biceps triceps latissimus trapezius quadriceps hamstrings glutes calves'))
     return True

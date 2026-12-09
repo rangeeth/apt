@@ -1691,22 +1691,69 @@
    "watch": "If the hamstrings cramp, lower the weight and flex the toes up (dorsiflexion)."
   },
   {
-   "slug": "romanian-deadlift",
-   "name": "Romanian / stiff-leg deadlift",
+   "slug": "stiff-leg-deadlift",
+   "name": "Stiff-leg deadlift",
    "group": "Legs",
    "mm": [
-    "Stiff-leg or Romanian deadlift"
+    "Stiff-leg deadlift"
    ],
    "muscles": "Hamstrings, gluteus maximus, erector spinae",
-   "equip": "Dumbbells or barbell",
+   "equip": "Barbell or dumbbells",
    "setup": [
-    "Stand with the feet hip-width apart, holding the weight in front of the thighs.",
-    "Keep the knees soft with a slight, fixed bend; shoulders back, spine neutral."
+    "Stand over the bar with the feet hip-width apart; the bar starts on the floor (deloading: it rests on the floor every rep).",
+    "Keep the knees almost straight, shoulders back, spine neutral. Hold the bar just outside the legs."
    ],
    "steps": [
-    "Push the hips back as if closing a car door with the hips, letting the weight slide down the thighs.",
-    "Lower until you feel a strong stretch in the hamstrings, usually around mid-shin; stop before the back rounds.",
-    "Drive the hips forward to stand tall, squeezing the glutes."
+    "Lift first: stand tall by driving the hips forward, keeping the legs nearly straight and the bar close to the legs.",
+    "Squeeze the glutes at the top without leaning back.",
+    "Push the hips back and lower the bar under control until it touches the floor, or until you feel a strong hamstring stretch and the back is about to round; stop there.",
+    "Rest the bar on the floor, reset the brace, and start the next rep from the floor."
+   ],
+   "breathe": "Brace and breathe in at the bottom, out as you stand.",
+   "mistakes": [
+    [
+     "Rounding the back",
+     "Stop the descent earlier and keep the chest proud."
+    ],
+    [
+     "Bending the knees into a regular deadlift",
+     "Keep the legs nearly straight so the hamstrings, not the quadriceps, do the work."
+    ],
+    [
+     "Bar drifting away from the legs",
+     "Keep the bar in contact with the thighs and shins."
+    ],
+    [
+     "Over-extending at the top",
+     "Finish upright with the glutes tight, not leaning back."
+    ]
+   ],
+   "cues": [
+    "Lift from the floor",
+    "Legs long, hips back",
+    "Flat back"
+   ],
+   "easier": "Raise the start point (blocks or a rack), use a lighter load, or practise a hip-hinge drill with a dowel.",
+   "harder": "Heavier loads, a pause just off the floor, or a single-leg version once the hinge is solid.",
+   "watch": "Less flexibility-dependent than the Romanian deadlift because the bar is reset on the floor, with no stretch reflex to lean on. Hamstring tightness still limits depth, so never chase the floor with a rounded back."
+  },
+  {
+   "slug": "romanian-deadlift",
+   "name": "Romanian deadlift",
+   "group": "Legs",
+   "mm": [
+    "Romanian deadlift"
+   ],
+   "muscles": "Hamstrings, gluteus maximus, erector spinae",
+   "equip": "Barbell or dumbbells",
+   "setup": [
+    "Stand tall holding the weight in front of the thighs, feet hip-width apart (non-deloading: the weight never rests on the floor).",
+    "Keep a slight, fixed bend in the knees; shoulders back, spine neutral."
+   ],
+   "steps": [
+    "Lower first: push the hips back as if closing a car door with the hips, letting the weight slide down the thighs.",
+    "Lower until you feel a strong stretch in the hamstrings, usually around mid-shin; stop before the back rounds. The stretch reflex helps you reverse.",
+    "Drive the hips forward to stand tall, squeezing the glutes. Do not rest the weight down; go straight into the next rep."
    ],
    "breathe": "In as you hinge down, out as you stand.",
    "mistakes": [
@@ -1733,8 +1780,8 @@
     "Flat back"
    ],
    "easier": "A hip-hinge drill with a dowel, a band pull-through, or a shallower range.",
-   "harder": "Heavier loads, a pause at the bottom, a single-leg Romanian deadlift.",
-   "watch": "The hamstrings contribute little in squats and regular deadlifts, which is why this stiff-leg version is used to train them."
+   "harder": "Heavier loads, a pause at the bottom, or a single-leg Romanian deadlift.",
+   "watch": "More dependent on hamstring flexibility than the stiff-leg deadlift, because you start with the lowering and the range stops where the hamstrings or back limit you. The hamstrings contribute little in squats and regular deadlifts, which is why both hinges are used to train them."
   },
   {
    "slug": "standing-calf-raise",
