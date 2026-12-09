@@ -15,7 +15,7 @@ if(th){paint();th.onclick=function(){var t=isDark()?'light':'dark';root.dataset.
   if(!inp||!box||!CS)return;
   var assets=CS.src.slice(0,CS.src.lastIndexOf('/')+1),home=assets.replace(/assets\/$/,'');
   var data=null,loading=false,items=[],sel=-1,timer=null;
-  var KIND={d:'Detailed notes',s:'Study notes',p:'Podcast'};
+  var KIND={d:'Detailed notes',s:'Study notes',p:'Podcast',t:'Tool'};
   function norm(s){return s.toLowerCase().replace(/₂/g,'2').replace(/[‘’]/g,"'")}
   function esc(s){return s.replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
   function rx(s){return s.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')}

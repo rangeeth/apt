@@ -160,7 +160,7 @@ def strip_tags(s):
 def fmt_min(sec):
     return '%d min' % round(sec / 60)
 
-ASSET_V = '6'   # bump when notes.css / notes.js change so browsers do not keep old copies
+ASSET_V = '7'   # bump when notes.css / notes.js change so browsers do not keep old copies
 
 THEME_INIT = ("<script>(function(){try{var t=localStorage.getItem('theme');"
               "if(t==='light'||t==='dark')document.documentElement.dataset.theme=t}catch(e){}})()</script>")
@@ -432,6 +432,100 @@ def build_topic_page(topic):
     write(os.path.join(NOTES, topic['slug'], 'index.html'),
           page('%s | Lecture notes' % topic['title'], body, 1, [(topic['title'], None)]))
 
+def build_muscle_map():
+    """Interactive muscle map: a self-contained fragment kept in tools/site-sources/muscle-map/."""
+    src = os.path.join(ROOT, 'tools', 'site-sources', 'muscle-map', 'muscle-map.html')
+    if not os.path.exists(src):
+        return False
+    write(os.path.join(NOTES, 'muscle-map', 'index.html'),
+          page('Muscle map', read(src), 1, [('Muscle map', None)], body_class='musclemap'))
+    SEARCH.append(dict(u='muscle-map/index.html', t='Muscle map', p='', l='Tools', k='t',
+                       x='Interactive map of the major muscles and the main exercises that target them. chest shoulders arms back core legs pectoralis deltoid biceps triceps latissimus trapezius quadriceps hamstrings glutes calves'))
+    return True
+
+def build_technique():
+    """Exercise technique guides: content in tools/site-sources/technique/exercises.json."""
+    src = os.path.join(ROOT, 'tools', 'site-sources', 'technique', 'exercises.json')
+    if not os.path.exists(src):
+        return False
+    d = json.loads(read(src))
+    groups = ['Chest', 'Shoulders', 'Arms', 'Back', 'Core', 'Legs']
+    def ul(items, tag='ul'):
+        return '<%s>%s</%s>' % (tag, ''.join('<li>%s</li>' % e(i) for i in items), tag)
+    cards = []
+    for x in d['exercises']:
+        mist = ''.join('<tr><td>%s</td><td>%s</td></tr>' % (e(a), e(b)) for a, b in x['mistakes'])
+        cues = ''.join('<span class="tqcue">%s</span>' % e(c) for c in x['cues'])
+        plain_txt = ' '.join([x['name'], x['group'], x['muscles'], x['equip']] + x['setup'] + x['steps'] + [m[0] + ' ' + m[1] for m in x['mistakes']] + x['cues'])
+        cards.append(f'''<article class="tqc" id="{x['slug']}" data-g="{x['group']}" data-s="{e(plain_txt.lower())}">
+<details><summary><span class="tqn">{e(x['name'])}</span><span class="tqm">{e(x['muscles'])}</span><span class="tqg g-{x['group']}">{x['group']}</span></summary>
+<div class="tqb"><div class="tqcol">
+<p class="tqeq"><b>Equipment:</b> {e(x['equip'])}</p>
+<h3>Set-up</h3>{ul(x['setup'])}
+<h3>The movement</h3>{ul(x['steps'], 'ol')}
+<h3>Breathing</h3><p>{e(x['breathe'])}</p>
+<h3>Coaching cues</h3><div class="tqcues">{cues}</div></div>
+<div class="tqcol"><h3>Common mistakes and fixes</h3>
+<table class="tqt"><thead><tr><th>You see</th><th>Coach</th></tr></thead><tbody>{mist}</tbody></table>
+<h3>Regress and progress</h3><p><b>Easier:</b> {e(x['easier'])}</p><p><b>Harder:</b> {e(x['harder'])}</p>
+<div class="note warn small"><b>Safety:</b> {e(x['watch'])}</div></div></div>
+</details></article>''')
+        SEARCH.append(dict(u='technique/index.html#' + x['slug'], t=x['name'], p=x['group'], l='Exercise technique', k='t',
+                           x=(' '.join(x['setup'] + x['steps'] + x['cues'] + [m[0] + ' ' + m[1] for m in x['mistakes']]))[:4000]))
+    fw = ''.join('<li><b>%s.</b> %s</li>' % (e(a), e(b)) for a, b in d['framework'])
+    chips = '<button class="chipb" type="button" data-g="" aria-pressed="true">All</button>' + ''.join(
+        '<button class="chipb" type="button" data-g="%s" aria-pressed="false">%s</button>' % (g, g) for g in groups)
+    body = f'''<main class="tqpage">
+<div class="dochead"><div class="eyebrow">Personal training &middot; Exercise technique</div><h1>How to do each exercise correctly</h1>
+<p class="lead">{e(d['intro'])}</p>
+<div class="note warn" role="note">{e(d['safety'])}</div></div>
+<details class="card tqfw"><summary><b>Coaching framework: how to correct form</b></summary><ol>{fw}</ol></details>
+<div class="tqbar"><div class="chips">{chips}</div>
+<input id="tqs" type="search" placeholder="Filter exercises ( e.g. squat, glutes, dumbbell )" aria-label="Filter exercises" autocomplete="off">
+<span class="chips"><button class="chipb" type="button" id="tqall" aria-pressed="false">Expand all</button><span id="tqn" class="mut"></span></span></div>
+<div id="tqlist">{''.join(cards)}</div></main>'''
+    css = """<style>
+.tqpage{max-width:1100px;margin:0 auto;padding:16px}
+.tqpage .lead{color:var(--mut);margin:0 0 10px}
+.tqfw{margin:14px 0;padding:10px 16px}.tqfw summary{cursor:pointer}.tqfw ol{margin:10px 0 2px;padding-left:20px}.tqfw li{margin:4px 0}
+.tqbar{position:sticky;top:50px;z-index:5;background:var(--page);padding:8px 0;display:flex;flex-wrap:wrap;gap:8px 12px;align-items:center;border-bottom:1px solid var(--line)}
+.tqbar .chips{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+#tqs{flex:1 1 220px;min-width:180px;font:inherit;font-size:14px;padding:7px 12px;border:1px solid var(--line);border-radius:999px;background:var(--bg);color:var(--fg)}
+.tqc{background:var(--bg);border:1px solid var(--line);border-radius:12px;margin:10px 0;box-shadow:var(--sh1)}
+.tqc summary{list-style:none;cursor:pointer;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 10px;padding:12px 16px;align-items:center}
+.tqc summary::-webkit-details-marker{display:none}
+.tqc summary::after{content:"+";grid-column:2;grid-row:1/3;font-size:22px;color:var(--mut);align-self:center}
+.tqc details[open] summary::after{content:"\\2212"}
+.tqn{font-weight:700;font-size:17px;grid-column:1}.tqm{color:var(--mut);font-size:13.5px;grid-column:1}
+.tqg{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.tqc summary:hover .tqn{color:var(--acc)}
+.tqb{display:grid;grid-template-columns:1fr 1fr;gap:6px 26px;padding:0 16px 14px;border-top:1px solid var(--line)}
+@media(max-width:800px){.tqb{grid-template-columns:1fr}}
+.tqb h3{font-size:12.5px;letter-spacing:.06em;text-transform:uppercase;color:var(--mut);margin:14px 0 4px}
+.tqb ul,.tqb ol{margin:4px 0;padding-left:20px}.tqb li{margin:3px 0}.tqb p{margin:4px 0}
+.tqeq{margin-top:12px!important}
+.tqcues{display:flex;flex-wrap:wrap;gap:6px}.tqcue{background:var(--acc-s);color:var(--acc);border-radius:999px;padding:3px 11px;font-size:13.5px;font-weight:600}
+.tqt{width:100%;border-collapse:collapse;font-size:14px}.tqt th{text-align:left;font-size:12.5px;color:var(--mut);padding:4px 6px;border-bottom:1px solid var(--line)}
+.tqt td{vertical-align:top;padding:6px;border-bottom:1px solid var(--line)}.tqt td:first-child{font-weight:600;width:38%}
+.tqc{scroll-margin-top:118px}.tqc:target{outline:2px solid var(--acc);outline-offset:2px}
+.tqc[hidden]{display:none}
+@media(max-width:800px){.tqbar{position:static}.tqc{scroll-margin-top:64px}}
+</style>"""
+    js = """<script>(function(){
+var list=document.getElementById('tqlist'),cards=[].slice.call(list.children),q=document.getElementById('tqs'),cn=document.getElementById('tqn'),all=document.getElementById('tqall'),chips=[].slice.call(document.querySelectorAll('.tqbar .chipb[data-g]')),g='';
+function apply(){var t=q.value.trim().toLowerCase().split(/\\s+/).filter(Boolean),n=0;
+ cards.forEach(function(c){var ok=(!g||c.dataset.g===g)&&t.every(function(w){return c.dataset.s.indexOf(w)>-1});c.hidden=!ok;if(ok)n++});
+ cn.textContent=n+' of '+cards.length+' exercises'}
+chips.forEach(function(b){b.onclick=function(){g=b.dataset.g;chips.forEach(function(x){x.setAttribute('aria-pressed',x===b)});apply()}});
+q.oninput=apply;
+var open=false;all.onclick=function(){open=!open;cards.forEach(function(c){if(!c.hidden)c.querySelector('details').open=open});all.textContent=open?'Collapse all':'Expand all';all.setAttribute('aria-pressed',open)};
+function hash(){var id=location.hash.slice(1),c=id&&document.getElementById(id);if(c&&c.classList.contains('tqc')){c.hidden=false;c.querySelector('details').open=true;setTimeout(function(){c.scrollIntoView({block:'start'})},30)}}
+window.addEventListener('hashchange',hash);apply();hash();
+})();</script>"""
+    write(os.path.join(NOTES, 'technique', 'index.html'),
+          page('Exercise technique', body, 1, [('Exercise technique', None)], extra_head=css, extra_body=js, body_class='techpage'))
+    return True
+
 def build_index():
     cards = []
     for t in TOPICS:
@@ -459,6 +553,13 @@ def build_index():
 <div class="note" role="note">{DISCLAIMER}</div></div>
 <h2 class="sec">Available now</h2>
 <div class="cards">{''.join(cards)}</div>
+<h2 class="sec">Tools</h2>
+<div class="cards"><article class="card"><h2><a href="muscle-map/index.html">Muscle map</a></h2>
+<p>Front and back views of the major muscles. Hover or tap a muscle to see its action and main exercises, or tap an exercise to see every muscle it works.</p>
+<div class="chips"><a class="chipl primary" href="muscle-map/index.html">Open the muscle map</a></div></article>
+<article class="card"><h2><a href="technique/index.html">Exercise technique</a></h2>
+<p>How to do 41 exercises correctly: set-up, movement, breathing, common mistakes with fixes, coaching cues, and easier and harder options.</p>
+<div class="chips"><a class="chipl primary" href="technique/index.html">Open the technique guides</a></div></article></div>
 <h2 class="sec">Course outline <span class="mut">{have} of {len(COURSE)} lectures added, in course order</span></h2>
 <ol class="outline">{''.join(rows)}</ol></main>'''
     write(os.path.join(NOTES, 'index.html'), page('Lecture notes', body, 0, []))
@@ -546,6 +647,8 @@ def main():
             build_lecture_pages(t, lec)
         build_podcast_page(t)
         build_topic_page(t)
+    build_muscle_map()
+    build_technique()
     build_index()
     write(os.path.join(NOTES, 'assets', 'search-index.json'),
           json.dumps(SEARCH, ensure_ascii=False, separators=(',', ':')))
