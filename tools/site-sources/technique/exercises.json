@@ -34,13 +34,13 @@
    "muscles": "Pectoralis major (sternocostal head dominant), triceps; anterior deltoid assists",
    "equip": "Flat bench, dumbbells",
    "setup": [
-    "Sit with the dumbbells on your thighs, lie back and bring them up one at a time (knees up to help).",
+    "Sit with the dumbbells on your thighs, lie back and swing them up one at a time using the push of the thighs while pressing the floor with the feet.",
     "Feet flat and planted, glutes and upper back on the bench, a small natural arch in the lower back.",
     "Pull the shoulder blades back and down and keep them there for the whole set.",
     "Start with the dumbbells over the mid-chest, palms facing forward, wrists stacked over the elbows."
    ],
    "steps": [
-    "Lower under control (about 2 to 3 seconds) until the dumbbells are beside the lower chest, the forearms are vertical and the upper arms are around level with the bench.",
+    "Lower under control (about 2 to 3 seconds) until the dumbbells are beside the lower chest and the upper arms are around level with the bench. The forearms need not be vertical: with dumbbells the hands can be closer together than with a bar.",
     "Keep the elbows about 45 to 60 degrees from the body, not flared out to 90.",
     "Press up and slightly inwards until the arms are straight, without slamming the elbows into lockout.",
     "Pause briefly at the top, then repeat."
@@ -85,7 +85,8 @@
    "setup": [
     "Set the bench to about 30 degrees. Steeper than about 45 degrees turns the exercise into a shoulder press.",
     "Get the dumbbells up as for the flat press, feet planted, shoulder blades back and down.",
-    "Start with the dumbbells over the upper chest, palms forward."
+    "Start with the dumbbells over the upper chest, palms forward.",
+    "Do not sit on the seat: lean back on the rest in a mini squat position so the force from the floor can flow up the body, and keep the head off the bench and steady."
    ],
    "steps": [
     "Lower under control until the dumbbells are beside the upper chest and the elbows are about 45 to 60 degrees from the body.",
@@ -159,6 +160,310 @@
    "easier": "Pec deck machine with a light weight.",
    "harder": "Single-arm cable fly, a slow 3-second opening, or a pause at the squeeze.",
    "watch": "Beginners should keep the range modest and the weight light. Stop if the front of the shoulder aches during the stretch."
+  },
+  {
+   "slug": "bench-press",
+   "name": "Bench press (barbell)",
+   "group": "Chest",
+   "mm": [
+    "Bench press"
+   ],
+   "muscles": "Pectoralis major (sternocostal head), anterior deltoid, triceps",
+   "equip": "Flat bench, barbell, rack, spotter",
+   "setup": [
+    "Set the rack so that, with the arms extended, the bar is at wrist level or just below, never above. A higher bar forces you to reach for it with the shoulders.",
+    "Lie with the eyes under the bar and both feet flat and planted. Press the floor away to build the leg drive; the small arch is a result of that, not something to force.",
+    "Pull the shoulder blades back and down before the first rep and keep them there.",
+    "Find your grip: lower the bar to the chest once and pause. At the bottom the forearms should look vertical. A spotter stands behind your head."
+   ],
+   "steps": [
+    "Unrack with the spotter, breathe in, and lower the bar under control to your landing point on the chest.",
+    "Press the bar up in a straight line while pressing the floor away through the feet.",
+    "Breathe out at the end of the repetition, then repeat."
+   ],
+   "breathe": "In before lowering, out at the end of the repetition.",
+   "mistakes": [
+    [
+     "Hands too wide or too narrow",
+     "Adjust until the forearms are vertical at the bottom. Too wide stresses the elbow, wrist and shoulder; too narrow is unsafe for the joints."
+    ],
+    [
+     "Resting a foot on the bench",
+     "Keep both feet on the floor. It gives up the leg drive and narrows the base."
+    ],
+    [
+     "Lifting the hips high to make a big arch",
+     "Let the arch come from the leg drive; a forced arch stresses the lower back and cannot be held for the set."
+    ],
+    [
+     "Bouncing the bar off the chest",
+     "Lower under control to the landing point."
+    ]
+   ],
+   "cues": [
+    "Press the floor away",
+    "Forearms vertical at the bottom",
+    "Shoulder blades back and down"
+   ],
+   "easier": "Dumbbell chest press or a machine chest press.",
+   "harder": "A pause on the chest, a slower lowering, or a heavier load with a spotter.",
+   "watch": "Never train heavy without a spotter or safety bars. \"Bench press\" on its own means a flat bench with a barbell."
+  },
+  {
+   "slug": "decline-press",
+   "name": "Decline press",
+   "group": "Chest",
+   "mm": [
+    "Decline press"
+   ],
+   "muscles": "Pectoralis major (abdominal head leads, sternocostal head second), anterior deltoid, triceps",
+   "equip": "Decline bench with leg pads, barbell or dumbbells, spotter",
+   "setup": [
+    "Set the bench to about 15 degrees decline and hook the knees and ankles under the two roller pads. The leg drive comes from pressing the lower leg against the pads.",
+    "The rest of the set-up is the same as the bench press: shoulder blades back and down, forearms vertical at the bottom with a barbell.",
+    "With dumbbells, have helpers hand them to you at the start, because the fixed legs cannot kick them up."
+   ],
+   "steps": [
+    "Lower the weight under control to the lower chest.",
+    "Press straight up. The bar path stays straight and perpendicular to the floor.",
+    "Control the way down on every rep."
+   ],
+   "breathe": "In before lowering, out at the end of the repetition.",
+   "mistakes": [
+    [
+     "Bringing the bar in an arc towards the chin",
+     "Keep a straight path. The bench angle already makes the abdominal head lead."
+    ],
+    [
+     "Bouncing off the chest",
+     "Lower under control."
+    ],
+    [
+     "Letting the shoulders roll forward",
+     "Keep the shoulder blades back and down."
+    ]
+   ],
+   "cues": [
+    "Press the pads away",
+    "Straight path, not an arc",
+    "Shoulder blades back and down"
+   ],
+   "easier": "A decline machine press, or a flat press.",
+   "harder": "Heavier load or slower lowering, always with a spotter.",
+   "watch": "Lying head down is not suitable for clients with high blood pressure, eye or heart conditions, or who feel dizzy. Refer them to a doctor first."
+  },
+  {
+   "slug": "cable-chest-press",
+   "name": "Cable chest press",
+   "group": "Chest",
+   "mm": [
+    "Cable chest press"
+   ],
+   "muscles": "Pectoralis major, anterior deltoid, triceps",
+   "equip": "PT station or two cable columns set close together",
+   "setup": [
+    "Bring both pulleys close together so the cables run in a straight line. On a machine with the stacks far apart the cables arc and it becomes a fly.",
+    "Stand facing away from the stack in a staggered stance with one leg forward and a slight forward lean. This widens the base of support so the centre of gravity stays inside it.",
+    "Hold the handles at chest height with the shoulder blades back and down."
+   ],
+   "steps": [
+    "Press the handles forward in a straight line until the arms are nearly straight.",
+    "Return slowly until you feel a stretch across the chest, without letting the shoulders roll forward.",
+    "Switch the leading leg halfway through the set or on the next set."
+   ],
+   "breathe": "Out as you press, in as you return.",
+   "mistakes": [
+    [
+     "Both feet level so balance is lost",
+     "Put one leg forward."
+    ],
+    [
+     "Cables too far apart so it becomes a fly",
+     "Use a PT station or bring the pulleys close."
+    ],
+    [
+     "Shrugging or leaning on the weight",
+     "Keep the shoulders down and the torso still."
+    ]
+   ],
+   "cues": [
+    "One foot forward",
+    "Straight line, not an arc",
+    "Shoulder blades back and down"
+   ],
+   "easier": "Seated machine press or a lighter weight.",
+   "harder": "Single-arm cable press, slower lowering.",
+   "watch": "Standing presses do not need a bench, which makes this a good alternative for clients who cannot lie down comfortably."
+  },
+  {
+   "slug": "machine-chest-press",
+   "name": "Machine chest press",
+   "group": "Chest",
+   "mm": [
+    "Machine chest press"
+   ],
+   "muscles": "Pectoralis major, anterior deltoid, triceps",
+   "equip": "Seated chest press machine (flat, incline or decline)",
+   "setup": [
+    "Adjust the seat so the handles are at mid-chest height, with the back flat on the pad and the feet flat on the floor.",
+    "Pull the shoulder blades back and down and keep them on the pad.",
+    "Notice the direction the humerus travels: a flat machine loads the sternocostal head, an incline machine the clavicular head and a decline machine the abdominal head."
+   ],
+   "steps": [
+    "Press the handles forward until the arms are nearly straight.",
+    "Pause briefly, then return slowly until the upper arms are about level with the chest."
+   ],
+   "breathe": "Out as you press, in as you return.",
+   "mistakes": [
+    [
+     "Seat too high or too low",
+     "Set the handles at mid-chest."
+    ],
+    [
+     "Shoulders rolling forward",
+     "Keep the shoulder blades back against the pad."
+    ],
+    [
+     "Locking the elbows hard",
+     "Stop just short of lockout."
+    ]
+   ],
+   "cues": [
+    "Handles at mid-chest",
+    "Shoulder blades on the pad",
+    "Smooth, slow return"
+   ],
+   "easier": "Lighter load, partial range.",
+   "harder": "Slower lowering, pause, single-arm presses on some machines.",
+   "watch": "A fixed path is a good learning option for beginners, because the machine controls the balance."
+  },
+  {
+   "slug": "incline-dumbbell-fly",
+   "name": "Incline dumbbell fly",
+   "group": "Chest",
+   "mm": [
+    "Incline dumbbell fly"
+   ],
+   "muscles": "Pectoralis major (clavicular head)",
+   "equip": "Adjustable bench (about 30 degrees), dumbbells",
+   "setup": [
+    "Set the bench to about 30 degrees. Do not sit on the seat: lean on the back rest in a mini squat position so the force from the floor can flow up the body.",
+    "Start with the dumbbells together over the upper chest, elbows slightly bent and fixed."
+   ],
+   "steps": [
+    "Open the arms in a wide arc until you feel a stretch across the chest.",
+    "Bring the dumbbells back together in the same arc.",
+    "Keep the elbow bend the same throughout."
+   ],
+   "breathe": "In as the arms open, out as they close.",
+   "mistakes": [
+    [
+     "Going heavy so the elbows bend and it becomes a press",
+     "A free-weight fly cannot restrict the path, so use a lighter weight and keep the elbow angle fixed."
+    ],
+    [
+     "Overstretching at the bottom",
+     "Stop where the chest stretch is comfortable."
+    ],
+    [
+     "Head pushing into the bench",
+     "Keep the head off the bench and steady."
+    ]
+   ],
+   "cues": [
+    "Hug a big tree",
+    "Elbows fixed",
+    "Light and controlled"
+   ],
+   "easier": "Pec deck or a cable fly with a light weight.",
+   "harder": "Slower lowering, or the cable scoop for a better resistance profile.",
+   "watch": "A free-weight fly loads the muscle most when it is long and almost nothing at the top. Cable and cam machines even this out."
+  },
+  {
+   "slug": "incline-cable-scoop",
+   "name": "Incline cable scoop",
+   "group": "Chest",
+   "mm": [
+    "Incline cable scoop"
+   ],
+   "muscles": "Pectoralis major (clavicular head)",
+   "equip": "Incline bench between two low pulleys",
+   "setup": [
+    "Set the incline bench between the cable columns with the pulleys at the bottom.",
+    "Do not sit on the seat: lean on the back rest in a mini squat position. Keep the head off the bench.",
+    "Hold a handle in each hand with a slight fixed bend in the elbows."
+   ],
+   "steps": [
+    "Sweep the handles up and together in a scooping arc in front of the upper chest.",
+    "Squeeze briefly when the hands meet.",
+    "Lower slowly along the same arc."
+   ],
+   "breathe": "Out as the hands meet, in as they open.",
+   "mistakes": [
+    [
+     "Bending the elbows so it becomes a press",
+     "Keep the elbow angle fixed."
+    ],
+    [
+     "Pulleys set too high",
+     "Set them at the bottom; that is what makes it an incline scoop."
+    ],
+    [
+     "Swinging the torso",
+     "Brace and use a lighter weight."
+    ]
+   ],
+   "cues": [
+    "Scoop up and together",
+    "Elbows fixed",
+    "Slow return"
+   ],
+   "easier": "Lighter weight, smaller range.",
+   "harder": "Single-arm scoop, pause at the top.",
+   "watch": "The cable gives a better resistance profile than a free-weight fly because there is still resistance at the top."
+  },
+  {
+   "slug": "pec-deck",
+   "name": "Pec deck (machine fly)",
+   "group": "Chest",
+   "mm": [
+    "Pec deck"
+   ],
+   "muscles": "Pectoralis major",
+   "equip": "Pec deck (cam machine)",
+   "setup": [
+    "Lean on the back rest and adjust the seat so the handles are at chest height.",
+    "Set the start position with the holes on the cam, and use the range limiting device so the stretch stays safe.",
+    "Keep the elbows slightly bent (\"shy of lock\") and the shoulder blades back and down."
+   ],
+   "steps": [
+    "Bring the handles to the front, then lower them out to the sides under control.",
+    "Bring them back together, squeezing the chest.",
+    "Breathe out after the squeeze."
+   ],
+   "breathe": "Out as the handles close, in as they open.",
+   "mistakes": [
+    [
+     "Overstretching at the back",
+     "Use the range limiting device; a very stretched muscle cannot generate force."
+    ],
+    [
+     "Locking the elbows",
+     "Keep a slight bend."
+    ],
+    [
+     "Shrugging",
+     "Keep the shoulders down."
+    ]
+   ],
+   "cues": [
+    "Elbows shy of lock",
+    "Squeeze together",
+    "Slow out"
+   ],
+   "easier": "Lighter weight, narrower range.",
+   "harder": "Slower lowering, a pause at the squeeze.",
+   "watch": "The same machine is used for the reverse fly with the handles set at the back."
   },
   {
    "slug": "strict-overhead-press",
@@ -375,6 +680,515 @@
    "easier": "Chest-supported fly on an incline bench or a machine.",
    "harder": "A pause at the top and a slower lowering.",
    "watch": "Use light weights. A chest-supported version is safest for beginners and for clients with back discomfort."
+  },
+  {
+   "slug": "face-pull",
+   "name": "Face pull",
+   "group": "Shoulders",
+   "mm": [
+    "Face pull"
+   ],
+   "muscles": "Posterior deltoid, middle trapezius, rhomboids, rotator cuff (external rotators)",
+   "equip": "Cable station with a rope",
+   "setup": [
+    "Set the cable at about upper-chest to face height and attach the rope.",
+    "Hold the rope with the palms facing each other, step back until the arms are straight, feet shoulder-width.",
+    "Stand tall, core braced, light weight."
+   ],
+   "steps": [
+    "Pull the rope towards the face, separating the two ends as you go.",
+    "Keep the elbows high and wide, above the wrists.",
+    "At the end, rotate the hands back so the thumbs point behind you, squeeze the shoulder blades together.",
+    "Return slowly."
+   ],
+   "breathe": "Out as you pull, in as you return.",
+   "mistakes": [
+    [
+     "Too heavy, leaning back",
+     "Use a light weight and stay tall."
+    ],
+    [
+     "Elbows dropping low so it becomes a row",
+     "Keep the elbows high and wide."
+    ],
+    [
+     "Shrugging towards the ears",
+     "Keep the shoulders down."
+    ]
+   ],
+   "cues": [
+    "Pull apart, not just back",
+    "Elbows high",
+    "Thumbs behind you"
+   ],
+   "easier": "Resistance band face pulls.",
+   "harder": "A pause at the end, or slower return.",
+   "watch": "Light weight is the point; this exercise is for shoulder health and posture."
+  },
+  {
+   "slug": "push-press",
+   "name": "Push press",
+   "group": "Shoulders",
+   "mm": [
+    "Push press"
+   ],
+   "muscles": "Anterior deltoid, triceps; legs and core transfer the force",
+   "equip": "Barbell and rack",
+   "setup": [
+    "Rest the bar on the front of the shoulders in the front rack position with a two-finger grip and the elbows slightly forward of the bar.",
+    "Stand with the feet hip-width apart, core braced, ribs down."
+   ],
+   "steps": [
+    "Dip a small amount at the hips and knees, like pushing a spring.",
+    "Extend quickly. The recoil lifts the bar off the shoulders and the anterior deltoid finishes the press overhead.",
+    "Lower the bar to the shoulders and dip slightly again to absorb the landing."
+   ],
+   "breathe": "Breathe in and brace before the dip, out near the top.",
+   "mistakes": [
+    [
+     "Delayed dip after the bar has landed",
+     "Time the second dip with the landing."
+    ],
+    [
+     "Premature dip before the bar lands",
+     "Wait for the landing."
+    ],
+    [
+     "Turning it into a squat",
+     "The dip only creates a spring; keep it small."
+    ],
+    [
+     "Leaning back",
+     "Keep the ribs down and the glutes tight."
+    ]
+   ],
+   "cues": [
+    "Dip, drive, finish",
+    "Small spring, not a squat",
+    "Ribs down"
+   ],
+   "easier": "Strict overhead press.",
+   "harder": "A heavier load as technique improves.",
+   "watch": "The push press is a structural lift when done with a barbell. Teach the strict press first and use a light bar to learn the timing."
+  },
+  {
+   "slug": "push-jerk",
+   "name": "Push jerk",
+   "group": "Shoulders",
+   "mm": [
+    "Push jerk"
+   ],
+   "muscles": "Anterior deltoid, triceps, legs and core (full body)",
+   "equip": "Barbell and rack",
+   "setup": [
+    "Start in the front rack position as for the push press.",
+    "This is an advanced Olympic lifting skill. Learn it with a coach and a light bar."
+   ],
+   "steps": [
+    "Dip and drive as in the push press.",
+    "Instead of pressing the bar up, drop under it into a split stance and lock the arms overhead.",
+    "Bring the feet back together and stand tall."
+   ],
+   "breathe": "Breathe in and brace before the dip.",
+   "mistakes": [
+    [
+     "Pressing the bar instead of dropping under it",
+     "Commit to the drop into the split stance."
+    ],
+    [
+     "Poor timing of the dip",
+     "Practise the push press first."
+    ],
+    [
+     "Unstable landing",
+     "Use a lighter load."
+    ]
+   ],
+   "cues": [
+    "Drive, then drop under",
+    "Lock out overhead",
+    "Stable feet"
+   ],
+   "easier": "Push press.",
+   "harder": "Heavier loads under a coach.",
+   "watch": "This is the heaviest overhead lift (jerk, then push press, then strict press). It is the third part of the clean and jerk. Most general-population clients do not need it."
+  },
+  {
+   "slug": "seated-overhead-press",
+   "name": "Seated overhead press",
+   "group": "Shoulders",
+   "mm": [
+    "Seated overhead press"
+   ],
+   "muscles": "Anterior deltoid, triceps",
+   "equip": "Adjustable bench with back rest, dumbbells",
+   "setup": [
+    "Set the back rest to about 80 degrees, not 90. At 90 degrees the line of force runs along the spine onto the pelvis.",
+    "Sit with the feet flat, back against the rest, core braced.",
+    "Hold the dumbbells at shoulder height with the forearms vertical."
+   ],
+   "steps": [
+    "Press the dumbbells straight up until the arms are extended.",
+    "Lower under control to shoulder height."
+   ],
+   "breathe": "Out as you press, in as you lower.",
+   "mistakes": [
+    [
+     "Back rest at 90 degrees",
+     "Use about 80 degrees to protect the spine."
+    ],
+    [
+     "Arching the lower back",
+     "Keep the ribs down and the back on the rest."
+    ],
+    [
+     "Shrugging up",
+     "Keep the shoulders down."
+    ]
+   ],
+   "cues": [
+    "Back rest at 80 degrees",
+    "Press straight up",
+    "Ribs down"
+   ],
+   "easier": "Lighter dumbbells or a shoulder press machine.",
+   "harder": "Heavier dumbbells or a slower lowering.",
+   "watch": "A seated press is always strict: no help from the legs, which lets the nervous system focus on the shoulder."
+  },
+  {
+   "slug": "cable-lateral-raise",
+   "name": "Cable lateral raise",
+   "group": "Shoulders",
+   "mm": [
+    "Cable lateral raise"
+   ],
+   "muscles": "Middle deltoid; supraspinatus (first 20 to 30 degrees)",
+   "equip": "Low cable pulley, single handle",
+   "setup": [
+    "Stand with the cable coming from behind the body, so the body acts as a barrier that keeps the arm in the side plane.",
+    "Hold the handle in the hand farther from the stack, slight bend in the elbow, torso tall."
+   ],
+   "steps": [
+    "Raise the arm out to the side up to shoulder height, leading with the elbow.",
+    "Pause, then lower slowly.",
+    "Do all the reps on one side, then switch."
+   ],
+   "breathe": "Out as you lift, in as you lower.",
+   "mistakes": [
+    [
+     "Drifting the arm forward",
+     "The cable from behind keeps it in the side plane; stay there."
+    ],
+    [
+     "Shrugging",
+     "Keep the shoulder down."
+    ],
+    [
+     "Swinging the torso",
+     "Use a lighter weight."
+    ]
+   ],
+   "cues": [
+    "Cable from behind",
+    "Lead with the elbow",
+    "Slow lowering"
+   ],
+   "easier": "Dumbbell lateral raise with a light weight.",
+   "harder": "Slower tempo, a pause at the top.",
+   "watch": "The cable gives resistance from the very first degrees, which a dumbbell does not. That is why it trains the supraspinatus as well."
+  },
+  {
+   "slug": "machine-lateral-raise",
+   "name": "Machine lateral raise",
+   "group": "Shoulders",
+   "mm": [
+    "Machine lateral raise"
+   ],
+   "muscles": "Middle deltoid",
+   "equip": "Lateral raise machine (plate-loaded or cam)",
+   "setup": [
+    "Sit with the back on the pad and the elbows bent on the arm pads, set to start at the sides.",
+    "Set the seat so the shoulder joint lines up with the machine axis."
+   ],
+   "steps": [
+    "Raise the arms out to the sides up to shoulder height.",
+    "Pause, then lower slowly."
+   ],
+   "breathe": "Out as you lift, in as you lower.",
+   "mistakes": [
+    [
+     "Shrugging",
+     "Keep the shoulders down."
+    ],
+    [
+     "Using momentum",
+     "Slow down and reduce the weight."
+    ],
+    [
+     "Seat too low or too high",
+     "Align the shoulder with the axis."
+    ]
+   ],
+   "cues": [
+    "Elbows on the pads",
+    "Up to shoulder height",
+    "Slow lowering"
+   ],
+   "easier": "Lighter weight.",
+   "harder": "Slower tempo, pauses.",
+   "watch": "A cam machine has a better resistance profile than dumbbells. The pads support the wrist and elbow when you go heavy."
+  },
+  {
+   "slug": "upright-row",
+   "name": "Upright row",
+   "group": "Shoulders",
+   "mm": [
+    "Upright row"
+   ],
+   "muscles": "Middle deltoid (shoulder abduction with elbow flexion); upper trapezius assists",
+   "equip": "Dumbbells, barbell or cable",
+   "setup": [
+    "Stand tall, feet hip-width apart, holding the weight in front of the thighs with a shoulder-width grip.",
+    "Brace the core and keep the ribs down."
+   ],
+   "steps": [
+    "Pull the weight up in a straight line close to the body, leading with the elbows.",
+    "Stop at about chest height.",
+    "Lower slowly."
+   ],
+   "breathe": "Out as you pull, in as you lower.",
+   "mistakes": [
+    [
+     "Pulling above the chest",
+     "Stop at chest height; higher can pinch the shoulder."
+    ],
+    [
+     "Swinging the body",
+     "Use a lighter weight."
+    ],
+    [
+     "Hands too narrow",
+     "Use about shoulder width."
+    ]
+   ],
+   "cues": [
+    "Elbows lead",
+    "Close to the body",
+    "Stop at chest height"
+   ],
+   "easier": "Lighter dumbbells.",
+   "harder": "A slower lowering, a cable version.",
+   "watch": "A compound exercise, so the path is a straight line. Stop if the front of the shoulder pinches."
+  },
+  {
+   "slug": "machine-reverse-fly",
+   "name": "Machine reverse fly",
+   "group": "Shoulders",
+   "mm": [
+    "Machine reverse fly"
+   ],
+   "muscles": "Posterior deltoid, middle trapezius, rhomboids",
+   "equip": "Pec deck machine set to the rear",
+   "setup": [
+    "Face the back rest with the chest against it and the feet flat.",
+    "Set the handles at the back and the arms level with the shoulders."
+   ],
+   "steps": [
+    "Move the arms out and back, keeping a slight bend in the elbows. The concentric comes first on this machine.",
+    "Squeeze the shoulder blades together.",
+    "Return slowly."
+   ],
+   "breathe": "Out as you open, in as you return.",
+   "mistakes": [
+    [
+     "Shrugging",
+     "Keep the shoulders down."
+    ],
+    [
+     "Using the legs or leaning back",
+     "Keep the chest on the pad."
+    ],
+    [
+     "Locking the elbows",
+     "Keep a slight bend."
+    ]
+   ],
+   "cues": [
+    "Chest on the pad",
+    "Elbows lead",
+    "Slow return"
+   ],
+   "easier": "Lighter weight.",
+   "harder": "Pause at the squeeze, slower return.",
+   "watch": "This is the same machine as the pec deck, used facing the other way."
+  },
+  {
+   "slug": "rear-delt-row",
+   "name": "Rear delt row (machine)",
+   "group": "Shoulders",
+   "mm": [
+    "Rear delt row"
+   ],
+   "muscles": "Posterior deltoid, middle trapezius, rhomboids",
+   "equip": "Chest-supported row machine with horizontal handles",
+   "setup": [
+    "Sit with the chest on the pad and the feet flat.",
+    "Use the horizontal handles and set the start so the arms are straight in front of you."
+   ],
+   "steps": [
+    "Pull the elbows back and out to shoulder height.",
+    "Squeeze the shoulder blades together.",
+    "Return slowly."
+   ],
+   "breathe": "Out as you pull, in as you return.",
+   "mistakes": [
+    [
+     "Elbows tucking in so it becomes a lat row",
+     "Keep the elbows out at shoulder height; horizontal handles target the rear deltoid."
+    ],
+    [
+     "Shrugging",
+     "Keep the shoulders down."
+    ],
+    [
+     "Leaning off the pad",
+     "Keep the chest on the pad."
+    ]
+   ],
+   "cues": [
+    "Elbows out wide",
+    "Chest on the pad",
+    "Squeeze back"
+   ],
+   "easier": "Lighter weight.",
+   "harder": "Slower return, pause.",
+   "watch": "Vertical handles with the elbows close shift the work to the latissimus dorsi; horizontal handles shift it to the rear deltoid."
+  },
+  {
+   "slug": "standing-multi-flight",
+   "name": "Standing multi-flight machine",
+   "group": "Shoulders",
+   "mm": [
+    "Standing multi-flight machine"
+   ],
+   "muscles": "Anterior deltoid, middle deltoid; latissimus dorsi (shoulder adduction)",
+   "equip": "Standing multi-flight machine",
+   "setup": [
+    "Set the pulley axis at shoulder height and the lever for the exercise you want. Work one arm at a time.",
+    "Stand tall, feet apart, core braced."
+   ],
+   "steps": [
+    "Flexion (front): move the arm forward and up in the sagittal plane for the anterior deltoid.",
+    "Abduction (side): move the arm out to the side for the middle deltoid; the resistance comes from the side, which is what the muscle needs.",
+    "Adduction: set the lever high and bring it down for an isolation exercise for the latissimus dorsi."
+   ],
+   "breathe": "Out as you lift, in as you return.",
+   "mistakes": [
+    [
+     "Leaning to move the lever",
+     "Keep the torso still."
+    ],
+    [
+     "Shrugging",
+     "Keep the shoulder down."
+    ],
+    [
+     "Starting with the wrong axis height",
+     "Line the pulley axis up with the shoulder."
+    ]
+   ],
+   "cues": [
+    "Axis at the shoulder",
+    "One arm at a time",
+    "Slow return"
+   ],
+   "easier": "Lighter weight.",
+   "harder": "Slower tempo, pauses.",
+   "watch": "The adduction version is an isolation exercise for the latissimus dorsi with no help from the elbow flexors, unlike the wide-grip lat pull-down or pull-up."
+  },
+  {
+   "slug": "cable-external-rotation",
+   "name": "Cable shoulder rotation",
+   "group": "Shoulders",
+   "mm": [
+    "Cable external rotation"
+   ],
+   "muscles": "Rotator cuff: infraspinatus and teres minor (external rotation) or subscapularis (internal rotation)",
+   "equip": "Cable station, single handle",
+   "setup": [
+    "Set the cable level with the forearm so the line of force matches the horizontal line of movement.",
+    "Stand side-on with the elbow bent to 90 degrees against the side, forearm pointing forward.",
+    "Use a very light weight."
+   ],
+   "steps": [
+    "External rotation: stand side-on with the working arm farther from the stack, so the cable pulls the hand in towards the stomach. Rotate the forearm outwards, away from the stomach, keeping the elbow on the towel.",
+    "Return slowly.",
+    "Internal rotation: turn around so the working arm is nearer the stack, so the cable pulls the hand outwards. Rotate the forearm in towards the stomach against it."
+   ],
+   "breathe": "Breathe normally.",
+   "mistakes": [
+    [
+     "Letting the elbow leave the side",
+     "Tuck a rolled towel between the elbow and the body."
+    ],
+    [
+     "Too heavy",
+     "The rotator cuff is small; use a light weight."
+    ],
+    [
+     "Twisting the body",
+     "Keep the trunk still."
+    ]
+   ],
+   "cues": [
+    "Elbow on the towel",
+    "Cable level with the forearm",
+    "Light and slow"
+   ],
+   "easier": "A resistance band.",
+   "harder": "Slower tempo, more reps.",
+   "watch": "The side you hold the handle on and the direction you rotate decide which cuff muscle works in the lifting phase. Train the cuff for strength at the end of the workout and for mobility at the start."
+  },
+  {
+   "slug": "side-lying-external-rotation",
+   "name": "Side-lying dumbbell external rotation",
+   "group": "Shoulders",
+   "mm": [
+    "Side-lying external rotation"
+   ],
+   "muscles": "Rotator cuff: infraspinatus and teres minor",
+   "equip": "Light dumbbell, bench or mat",
+   "setup": [
+    "Lie on one side with the elbow bent to 90 degrees against the body, a towel between the elbow and ribs, and the dumbbell in the upper hand resting across the stomach."
+   ],
+   "steps": [
+    "Rotate the forearm up towards the ceiling, keeping the elbow on the towel.",
+    "Lower slowly under control.",
+    "Switch sides."
+   ],
+   "breathe": "Breathe normally.",
+   "mistakes": [
+    [
+     "Lifting the elbow off the body",
+     "Keep the towel squeezed in place."
+    ],
+    [
+     "Using a heavy weight",
+     "A very light dumbbell is enough."
+    ],
+    [
+     "Rolling the trunk",
+     "Keep the body still."
+    ]
+   ],
+   "cues": [
+    "Elbow on the towel",
+    "Rotate up",
+    "Slow lowering"
+   ],
+   "easier": "No weight, or a band.",
+   "harder": "Slower tempo, a light pause at the top.",
+   "watch": "Here the line of force (down) matches the line of movement, so only the lifting phase trains the external rotators. Internal rotation cannot be trained this way."
   },
   {
    "slug": "dumbbell-curl",
@@ -666,6 +1480,585 @@
    "watch": "Clear the walking path first. Stop the set when the grip fails and the posture breaks down."
   },
   {
+   "slug": "barbell-curl",
+   "name": "Barbell / EZ-bar curl",
+   "group": "Arms",
+   "mm": [
+    "Barbell curl",
+    "EZ-bar curl"
+   ],
+   "muscles": "Biceps brachii (elbow flexion); brachialis and brachioradialis assist",
+   "equip": "Barbell or EZ bar",
+   "setup": [
+    "Stand tall, feet hip-width apart, holding the bar with the palms up at about shoulder width.",
+    "Elbows by the ribs, shoulders relaxed.",
+    "If the wrists or forearms feel uncomfortable on a straight bar, use an EZ bar: it is slightly tilted, not fully supinated."
+   ],
+   "steps": [
+    "Curl the bar up by bending the elbows, keeping the upper arms still.",
+    "Squeeze at the top.",
+    "Lower slowly until the arms are straight."
+   ],
+   "breathe": "Out as you curl, in as you lower.",
+   "mistakes": [
+    [
+     "Swinging the body",
+     "Lighter weight, glutes tight."
+    ],
+    [
+     "Elbows drifting forward",
+     "Pin the elbows to the sides."
+    ],
+    [
+     "Short range",
+     "Lower until the arms are straight."
+    ]
+   ],
+   "cues": [
+    "Elbows still",
+    "Squeeze the top",
+    "Slow lowering"
+   ],
+   "easier": "Dumbbells or a lighter bar.",
+   "harder": "A 3-second lowering.",
+   "watch": "A bar works the biceps for elbow flexion but cannot add the turning (supination) of the dumbbell curl. The EZ bar shifts a little load to the brachioradialis."
+  },
+  {
+   "slug": "cable-curl",
+   "name": "Cable curl (facing away)",
+   "group": "Arms",
+   "mm": [
+    "Cable curl"
+   ],
+   "muscles": "Biceps brachii; brachialis and brachioradialis assist",
+   "equip": "Low cable pulley with a straight or EZ attachment",
+   "setup": [
+    "Set the pulley low and stand with the back to the stack, a few steps away, in a split stance.",
+    "Hold the handle with the palms up, arms straight down and a little behind the body, elbows by the ribs."
+   ],
+   "steps": [
+    "Curl the handle up, keeping the elbows still.",
+    "Squeeze at the top.",
+    "Lower slowly until the arms are straight."
+   ],
+   "breathe": "Out as you curl, in as you lower.",
+   "mistakes": [
+    [
+     "Leaning back or swinging",
+     "Brace and use a lighter weight."
+    ],
+    [
+     "Elbows moving forward",
+     "Keep them by the ribs."
+    ],
+    [
+     "Facing the stack instead of away",
+     "Facing away puts the highest resistance low in the range, where the biceps is strongest."
+    ]
+   ],
+   "cues": [
+    "Face away from the stack",
+    "Elbows still",
+    "Slow lowering"
+   ],
+   "easier": "Lighter weight.",
+   "harder": "Single-arm cable curl, slower lowering.",
+   "watch": "Facing away is the better choice because resistance is greatest low in the range. Facing the stack puts the peak resistance around 90 degrees."
+  },
+  {
+   "slug": "concentration-curl",
+   "name": "Concentration curl",
+   "group": "Arms",
+   "mm": [
+    "Concentration curl"
+   ],
+   "muscles": "Biceps brachii (reduced contribution at the elbow with the shoulder flexed)",
+   "equip": "Dumbbell and bench",
+   "setup": [
+    "Sit on a bench with the legs apart and rest the back of the upper arm against the inner thigh.",
+    "Hold a light dumbbell with the arm hanging and the palm facing in or up."
+   ],
+   "steps": [
+    "Curl the dumbbell up towards the shoulder.",
+    "Squeeze, then lower slowly."
+   ],
+   "breathe": "Out as you curl, in as you lower.",
+   "mistakes": [
+    [
+     "Swinging the body",
+     "Keep the torso still."
+    ],
+    [
+     "Using a heavy weight",
+     "Light and controlled."
+    ],
+    [
+     "Expecting a biceps peak",
+     "The peak is genetic; the exercise does not build it."
+    ]
+   ],
+   "cues": [
+    "Upper arm against the thigh",
+    "Light and controlled",
+    "Slow lowering"
+   ],
+   "easier": "A lighter dumbbell.",
+   "harder": "Slower tempo.",
+   "watch": "The shoulder is held in flexion, so the biceps is already shortened at the shoulder and contributes less at the elbow. The same applies to spider curls and high pulley curls. Use them as extra exercises, not the main curl."
+  },
+  {
+   "slug": "zottman-curl",
+   "name": "Zottman curl",
+   "group": "Arms",
+   "mm": [
+    "Zottman curl"
+   ],
+   "muscles": "Biceps brachii (up), brachialis and forearm muscles (down)",
+   "equip": "Dumbbells",
+   "setup": [
+    "Stand tall with a dumbbell in each hand, palms up, elbows by the ribs."
+   ],
+   "steps": [
+    "Curl the dumbbells up with the palms up.",
+    "At the top, rotate the wrists so the palms face down.",
+    "Lower slowly with the palms down, then rotate back to palms up at the bottom."
+   ],
+   "breathe": "Out as you curl, in as you lower.",
+   "mistakes": [
+    [
+     "Swinging",
+     "Lighter weight and a slower tempo."
+    ],
+    [
+     "Rushing the wrist turn",
+     "Turn smoothly at the top."
+    ],
+    [
+     "Heavy loads",
+     "The grip turn adds wrist risk, so keep it light."
+    ]
+   ],
+   "cues": [
+    "Up palms up, down palms down",
+    "Smooth turn",
+    "Light weight"
+   ],
+   "easier": "A lighter dumbbell, or a plain curl.",
+   "harder": "Slower lowering.",
+   "watch": "Because the grip changes, the biceps does the concentric and the brachialis the eccentric, so neither gets a full repetition. It is an extra exercise, not a main one."
+  },
+  {
+   "slug": "dumbbell-kickback",
+   "name": "Dumbbell kickback",
+   "group": "Arms",
+   "mm": [
+    "Dumbbell kickback"
+   ],
+   "muscles": "Triceps (lateral and medial heads; the long head is blocked)",
+   "equip": "Dumbbell and bench",
+   "setup": [
+    "Place one hand and the same-side knee on a bench, the other foot on the floor, the back flat.",
+    "Hold the dumbbell with the upper arm along the torso and the elbow bent to 90 degrees."
+   ],
+   "steps": [
+    "Straighten the elbow, moving only the forearm.",
+    "Squeeze the triceps at the end.",
+    "Lower slowly to 90 degrees."
+   ],
+   "breathe": "Out as you straighten, in as you lower.",
+   "mistakes": [
+    [
+     "Swinging the upper arm",
+     "Keep it still along the body."
+    ],
+    [
+     "Dropping the elbow",
+     "Keep it high, level with the torso."
+    ],
+    [
+     "Using a heavy weight",
+     "Light and controlled."
+    ]
+   ],
+   "cues": [
+    "Upper arm still",
+    "Straighten and squeeze",
+    "Slow lowering"
+   ],
+   "easier": "A lighter dumbbell.",
+   "harder": "Slower tempo.",
+   "watch": "The shoulder is held in extension, so the shoulder extensors are already contracted and the long head is limited (MAI). Use the standing cable extension for the long head."
+  },
+  {
+   "slug": "skull-crusher",
+   "name": "Skull crusher (lying triceps extension)",
+   "group": "Arms",
+   "mm": [
+    "Skull crusher"
+   ],
+   "muscles": "Triceps (shoulder held flexed, so the long head is blocked by reciprocal inhibition)",
+   "equip": "Flat bench, EZ bar or dumbbells",
+   "setup": [
+    "Lie on the bench with the feet flat and hold an EZ bar over the chest with the arms straight, palms forward.",
+    "Keep the upper arms vertical, the elbows pointing at the ceiling."
+   ],
+   "steps": [
+    "Bend the elbows to lower the bar towards the forehead, moving only the forearms.",
+    "Stop just above the forehead.",
+    "Straighten the elbows back to the start."
+   ],
+   "breathe": "In as you lower, out as you extend.",
+   "mistakes": [
+    [
+     "Elbows flaring out",
+     "Keep them narrow and pointing up."
+    ],
+    [
+     "Upper arms drifting back",
+     "Keep them vertical."
+    ],
+    [
+     "Too heavy, so the bar drops",
+     "Use a lighter weight and a spotter."
+    ]
+   ],
+   "cues": [
+    "Elbows point up",
+    "Only the forearms move",
+    "Slow lowering"
+   ],
+   "easier": "Dumbbell version or a cable version.",
+   "harder": "Slower lowering, a pause at the bottom.",
+   "watch": "Use a spotter for heavy sets and keep the bar travelling over the forehead, never over the face."
+  },
+  {
+   "slug": "overhead-triceps-extension",
+   "name": "Overhead triceps extension",
+   "group": "Arms",
+   "mm": [
+    "Overhead triceps extension"
+   ],
+   "muscles": "Triceps (shoulder held flexed, so the long head is limited)",
+   "equip": "Dumbbell or cable",
+   "setup": [
+    "Stand or sit tall, holding the weight overhead with the arms straight and the elbows by the ears.",
+    "Brace the core and keep the ribs down."
+   ],
+   "steps": [
+    "Bend the elbows to lower the weight behind the head, keeping the upper arms still.",
+    "Straighten the elbows back to the start."
+   ],
+   "breathe": "In as you lower, out as you extend.",
+   "mistakes": [
+    [
+     "Elbows flaring",
+     "Keep them pointing forward."
+    ],
+    [
+     "Arching the lower back",
+     "Brace and keep the ribs down."
+    ],
+    [
+     "Heavy weight over the head",
+     "Use a lighter load."
+    ]
+   ],
+   "cues": [
+    "Elbows by the ears",
+    "Only the forearms move",
+    "Ribs down"
+   ],
+   "easier": "A cable or band version.",
+   "harder": "Slower lowering.",
+   "watch": "The overhead cable and the lying cable extension are in the same category: the shoulder is held flexed, so the long head is limited."
+  },
+  {
+   "slug": "cable-pushdown",
+   "name": "Cable pushdown",
+   "group": "Arms",
+   "mm": [
+    "Cable pushdown"
+   ],
+   "muscles": "Triceps (lateral and medial heads best; the shoulder flexes, so the long head is limited)",
+   "equip": "High cable pulley, bar or rope",
+   "setup": [
+    "Stand facing the stack, feet staggered, elbows by the ribs, forearms parallel to the floor."
+   ],
+   "steps": [
+    "Push the attachment down until the arms are straight.",
+    "Squeeze, then let it rise slowly to about 90 degrees."
+   ],
+   "breathe": "Out as you push down, in as you return.",
+   "mistakes": [
+    [
+     "Elbows drifting forward",
+     "Keep them by the ribs."
+    ],
+    [
+     "Leaning over the bar",
+     "Stay tall."
+    ],
+    [
+     "Bouncing",
+     "Control the return."
+    ]
+   ],
+   "cues": [
+    "Elbows by the ribs",
+    "Straighten and squeeze",
+    "Slow return"
+   ],
+   "easier": "A band pushdown.",
+   "harder": "Slower return, a single arm.",
+   "watch": "It looks like the standing cable extension, but the shoulder flexes as you push down (like a dip), which limits the long head."
+  },
+  {
+   "slug": "parallel-bar-dips",
+   "name": "Parallel bar dips",
+   "group": "Arms",
+   "mm": [
+    "Parallel bar dips"
+   ],
+   "muscles": "Triceps (upright), pectoralis major (leaning forward); anterior deltoid",
+   "equip": "Parallel bars or an assisted dip machine",
+   "setup": [
+    "Grip the bars and support the body with straight arms.",
+    "Bend the knees and cross the feet so the body does not swing like a pendulum.",
+    "Stay upright for the triceps; lean forward for the chest."
+   ],
+   "steps": [
+    "Lower the body under control until the upper arms are about parallel to the floor.",
+    "Press back up until the arms are straight."
+   ],
+   "breathe": "In as you lower, out as you press.",
+   "mistakes": [
+    [
+     "Going too deep",
+     "Stop at about parallel to protect the shoulders."
+    ],
+    [
+     "Swinging",
+     "Cross the feet and control the tempo."
+    ],
+    [
+     "Shoulders shrugging",
+     "Keep the shoulders down."
+    ]
+   ],
+   "cues": [
+    "Upright for triceps",
+    "Control the lowering",
+    "Do not go too deep"
+   ],
+   "easier": "An assisted machine or bench dips with bent knees.",
+   "harder": "Add weight, slow the lowering.",
+   "watch": "A compound exercise with the shoulder flexing in the concentric. Beginners and clients with shoulder problems should start with an assisted version."
+  },
+  {
+   "slug": "bench-dips",
+   "name": "Bench dips",
+   "group": "Arms",
+   "mm": [
+    "Bench dips"
+   ],
+   "muscles": "Triceps; anterior deltoid",
+   "equip": "Bench",
+   "setup": [
+    "Sit on the edge of a bench, hands beside the hips, and slide the hips forward off the bench.",
+    "Bend the knees to 90 degrees with the feet flat on the floor."
+   ],
+   "steps": [
+    "Lower the hips by bending the elbows to about 90 degrees.",
+    "Press back up until the arms are straight."
+   ],
+   "breathe": "In as you lower, out as you press.",
+   "mistakes": [
+    [
+     "Hips drifting away from the bench",
+     "Keep the hips close to the bench."
+    ],
+    [
+     "Going too deep",
+     "Stop at about 90 degrees to protect the shoulders."
+    ],
+    [
+     "Shoulders shrugging",
+     "Keep them down."
+    ]
+   ],
+   "cues": [
+    "Hips close to the bench",
+    "90 degrees only",
+    "Shoulders down"
+   ],
+   "easier": "Bent knees, a smaller range.",
+   "harder": "Straighten the legs, add a weight on the lap.",
+   "watch": "The shoulder is forced into extension behind the body here, which many people find uncomfortable. Choose another triceps exercise for clients with shoulder issues."
+  },
+  {
+   "slug": "reverse-wrist-curl",
+   "name": "Reverse wrist curl",
+   "group": "Arms",
+   "mm": [
+    "Reverse wrist curl"
+   ],
+   "muscles": "Forearm extensors",
+   "equip": "Light dumbbell or barbell and bench",
+   "setup": [
+    "Sit with the forearm resting on the thigh or bench, palm down, wrist hanging over the edge.",
+    "Hold a very light dumbbell."
+   ],
+   "steps": [
+    "Lift the back of the hand up, bending the wrist back.",
+    "Pause, then lower slowly."
+   ],
+   "breathe": "Breathe normally.",
+   "mistakes": [
+    [
+     "Lifting the forearm off the support",
+     "Keep the forearm still."
+    ],
+    [
+     "Too heavy",
+     "Use a very light weight and 15 to 20 reps."
+    ],
+    [
+     "Jerky reps",
+     "Slow and smooth."
+    ]
+   ],
+   "cues": [
+    "Only the wrist moves",
+    "Light weight",
+    "Slow and smooth"
+   ],
+   "easier": "No weight, or a band.",
+   "harder": "Slower tempo.",
+   "watch": "Gripping already contracts the finger flexors, which relax the extensors (reciprocal inhibition), so keep the grip loose."
+  },
+  {
+   "slug": "dead-hang",
+   "name": "Dead hang",
+   "group": "Arms",
+   "mm": [
+    "Dead hang"
+   ],
+   "muscles": "Finger and forearm flexors (grip), isometric; lats and shoulders stabilise",
+   "equip": "Pull-up bar",
+   "setup": [
+    "Stand under the bar and grip it with the hands about shoulder-width, palms away.",
+    "Step off or lift the feet so the arms and body hang straight."
+   ],
+   "steps": [
+    "Hang with the arms straight and the shoulders slightly active (not shrugged up to the ears).",
+    "Hold until the grip begins to fail, then step down safely."
+   ],
+   "breathe": "Breathe steadily.",
+   "mistakes": [
+    [
+     "Letting go suddenly",
+     "Step down with control."
+    ],
+    [
+     "Swinging",
+     "Keep the body still."
+    ],
+    [
+     "Shoulders hunched",
+     "Keep the shoulders slightly down."
+    ]
+   ],
+   "cues": [
+    "Hang tall",
+    "Squeeze the bar",
+    "Step down safely"
+   ],
+   "easier": "Keep the toes on the floor, or use a lower bar.",
+   "harder": "A longer hold, or a thicker bar.",
+   "watch": "It is an isometric grip exercise: the length stays the same while tension changes. The grip fails when the load is more than the muscles can withstand."
+  },
+  {
+   "slug": "pinch-hold",
+   "name": "Pinch hold",
+   "group": "Arms",
+   "mm": [
+    "Pinch hold"
+   ],
+   "muscles": "Thumb and finger flexors (grip), isometric",
+   "equip": "Smooth weight plates",
+   "setup": [
+    "Hold a smooth plate by its edge between the thumb and fingers, arms by the sides."
+   ],
+   "steps": [
+    "Hold the plate until the grip begins to fail.",
+    "Start with the thumb and four fingers, then use the thumb and one finger, then switch fingers."
+   ],
+   "breathe": "Breathe steadily.",
+   "mistakes": [
+    [
+     "Dropping the plate on the feet",
+     "Hold it over a bench or mat."
+    ],
+    [
+     "Using too heavy a plate",
+     "Start light."
+    ],
+    [
+     "Shrugging",
+     "Keep the shoulders down."
+    ]
+   ],
+   "cues": [
+    "Pinch, do not squeeze with the palm",
+    "Stand tall",
+    "Control the lowering"
+   ],
+   "easier": "A lighter plate, thumb and four fingers.",
+   "harder": "A heavier plate, fewer fingers.",
+   "watch": "An isometric grip exercise. Do not hold a plate over the feet."
+  },
+  {
+   "slug": "hand-gripper",
+   "name": "Hand gripper (captains of crush)",
+   "group": "Arms",
+   "mm": [
+    "Hand gripper"
+   ],
+   "muscles": "Finger and forearm flexors (grip), length-changing",
+   "equip": "Spring hand gripper",
+   "setup": [
+    "Hold the gripper with the base of the palm on one handle and the fingers on the other.",
+    "Choose a resistance you can close with good control."
+   ],
+   "steps": [
+    "Squeeze the handles together as far as you can.",
+    "Hold for a second, then release slowly."
+   ],
+   "breathe": "Breathe normally.",
+   "mistakes": [
+    [
+     "Using one that is too strong",
+     "Start with a lower rating."
+    ],
+    [
+     "Letting it snap back",
+     "Release slowly."
+    ],
+    [
+     "Overdoing it",
+     "Rest the forearm tendons between sessions."
+    ]
+   ],
+   "cues": [
+    "Close fully",
+    "Slow release",
+    "Rest between sets"
+   ],
+   "easier": "A lighter gripper or a soft ball.",
+   "harder": "A stronger gripper.",
+   "watch": "Captains of crush are portable spring grippers with different ratings. A gorilla gripper is a plate-loaded version with a fixed and a moving arm. Both change the muscle length, unlike dead hangs and pinch holds."
+  },
+  {
    "slug": "shrug",
    "name": "Shrug",
    "group": "Back",
@@ -795,50 +2188,6 @@
    "easier": "A lighter weight or a smaller range.",
    "harder": "A longer pause, slower tempo.",
    "watch": "In ordinary vertical pulling the lower trapezius only holds the shoulder blade down. This is the exercise that trains it as the prime mover."
-  },
-  {
-   "slug": "face-pull",
-   "name": "Face pull",
-   "group": "Shoulders",
-   "mm": [
-    "Face pull"
-   ],
-   "muscles": "Posterior deltoid, middle trapezius, rhomboids, rotator cuff (external rotators)",
-   "equip": "Cable station with a rope",
-   "setup": [
-    "Set the cable at about upper-chest to face height and attach the rope.",
-    "Hold the rope with the palms facing each other, step back until the arms are straight, feet shoulder-width.",
-    "Stand tall, core braced, light weight."
-   ],
-   "steps": [
-    "Pull the rope towards the face, separating the two ends as you go.",
-    "Keep the elbows high and wide, above the wrists.",
-    "At the end, rotate the hands back so the thumbs point behind you, squeeze the shoulder blades together.",
-    "Return slowly."
-   ],
-   "breathe": "Out as you pull, in as you return.",
-   "mistakes": [
-    [
-     "Too heavy, leaning back",
-     "Use a light weight and stay tall."
-    ],
-    [
-     "Elbows dropping low so it becomes a row",
-     "Keep the elbows high and wide."
-    ],
-    [
-     "Shrugging towards the ears",
-     "Keep the shoulders down."
-    ]
-   ],
-   "cues": [
-    "Pull apart, not just back",
-    "Elbows high",
-    "Thumbs behind you"
-   ],
-   "easier": "Resistance band face pulls.",
-   "harder": "A pause at the end, or slower return.",
-   "watch": "Light weight is the point; this exercise is for shoulder health and posture."
   },
   {
    "slug": "wide-grip-lat-pulldown",
@@ -978,54 +2327,6 @@
    "watch": "Do not let the weight stack slam; control the return."
   },
   {
-   "slug": "deadlift",
-   "name": "Deadlift (regular)",
-   "group": "Legs",
-   "mm": [
-    "Deadlift"
-   ],
-   "muscles": "Gluteus maximus, adductor magnus, quadriceps (prime movers); hamstrings assist; erector spinae and core stabilise",
-   "equip": "Barbell and plates (or a trap bar or kettlebell)",
-   "setup": [
-    "Stand with the bar over the middle of the foot, feet hip-width apart.",
-    "Hinge and bend the knees to grip the bar just outside the legs, shoulders slightly in front of the bar.",
-    "Chest up, spine neutral, lats tight (imagine bending the bar around the legs), take a breath and brace."
-   ],
-   "steps": [
-    "Push the floor away: legs and hips drive, the hips and shoulders rise together.",
-    "Keep the bar in contact with the legs the whole way up.",
-    "Stand tall by squeezing the glutes; do not lean back at the top.",
-    "Lower by pushing the hips back first, then bending the knees once the bar passes them. Reset between reps rather than bouncing off the floor."
-   ],
-   "breathe": "Big breath and brace before each rep; breathe out at the top or after the lockout.",
-   "mistakes": [
-    [
-     "Rounding the back",
-     "Reset, lighten the load, and brace harder before the pull."
-    ],
-    [
-     "Bar drifting away from the body",
-     "Keep the bar against the legs."
-    ],
-    [
-     "Hips shooting up first",
-     "Push the floor away and lift hips and chest together."
-    ],
-    [
-     "Leaning back at lockout",
-     "Finish by squeezing the glutes; stand tall, not backwards."
-    ]
-   ],
-   "cues": [
-    "Push the floor away",
-    "Bar scrapes the legs",
-    "Proud chest"
-   ],
-   "easier": "Kettlebell or trap-bar deadlift, or a hip-hinge drill with a dowel.",
-   "harder": "Heavier loads, paused deadlifts, deficit pulls.",
-   "watch": "Learn the hip hinge before adding load. Avoid testing maximum weights with general-population clients. Use straps or a mixed grip when grip limits the set."
-  },
-  {
    "slug": "back-extension",
    "name": "Back extension",
    "group": "Back",
@@ -1067,6 +2368,464 @@
    "easier": "Bird dog or floor superman holds.",
    "harder": "Hold a plate at the chest, pause at the top.",
    "watch": "Stop if the lower back hurts. This is not a good exercise for clients with acute back pain."
+  },
+  {
+   "slug": "one-arm-row",
+   "name": "One-arm dumbbell row",
+   "group": "Back",
+   "mm": [
+    "One-arm row"
+   ],
+   "muscles": "Latissimus dorsi (shoulder extension), rhomboids, middle trapezius, elbow flexors",
+   "equip": "Dumbbell and bench",
+   "setup": [
+    "Place one hand and the same-side knee on the bench; the supporting arm is straight and vertical under the shoulder.",
+    "Keep the back flat and the torso about parallel to the floor, with the dumbbell hanging in a natural neutral grip."
+   ],
+   "steps": [
+    "Row the dumbbell in a straight line towards the hip, keeping the elbow close to the body.",
+    "Squeeze the shoulder blade back at the top.",
+    "Lower slowly until the arm is straight."
+   ],
+   "breathe": "Out as you row, in as you lower.",
+   "mistakes": [
+    [
+     "Rotating the torso to lift",
+     "Keep the torso still and square to the floor."
+    ],
+    [
+     "Rounding the back",
+     "Keep the spine neutral."
+    ],
+    [
+     "Shrugging",
+     "Pull the elbow back and down."
+    ]
+   ],
+   "cues": [
+    "Elbow to the hip",
+    "Flat back",
+    "Straight path"
+   ],
+   "easier": "A lighter dumbbell or a chest-supported row.",
+   "harder": "A heavier dumbbell, a pause at the top.",
+   "watch": "A unilateral exercise: each side works alone so the weaker side cannot hide."
+  },
+  {
+   "slug": "chest-supported-row",
+   "name": "Chest-supported row machine",
+   "group": "Back",
+   "mm": [
+    "Chest-supported row"
+   ],
+   "muscles": "Latissimus dorsi (vertical handles) or posterior deltoid (horizontal handles), rhomboids, middle trapezius",
+   "equip": "Chest-supported row machine",
+   "setup": [
+    "Set the chest pad so the arms reach the handles with the shoulder blades protracted at the start.",
+    "Sit with the chest firmly on the pad and the feet flat.",
+    "Choose the handles: vertical for the latissimus dorsi (shoulder extension), horizontal for the posterior deltoid."
+   ],
+   "steps": [
+    "Pull the handles back, driving the elbows past the torso.",
+    "Squeeze the shoulder blades together.",
+    "Return slowly until the arms are straight."
+   ],
+   "breathe": "Out as you pull, in as you return.",
+   "mistakes": [
+    [
+     "Lifting the chest off the pad",
+     "Keep the chest on the pad."
+    ],
+    [
+     "Shrugging",
+     "Keep the shoulders down."
+    ],
+    [
+     "Using a short range",
+     "Use the full range."
+    ]
+   ],
+   "cues": [
+    "Chest on the pad",
+    "Elbows back",
+    "Squeeze the shoulder blades"
+   ],
+   "easier": "A lighter weight.",
+   "harder": "A pause at the squeeze, single-arm pulls.",
+   "watch": "The chest and pelvis are both supported here, so the spine does not need to stabilise. Plate-loaded versions use a fulcrum and have a different resistance profile."
+  },
+  {
+   "slug": "barbell-row",
+   "name": "Barbell bent-over row",
+   "group": "Back",
+   "mm": [
+    "Barbell row"
+   ],
+   "muscles": "Latissimus dorsi, rhomboids, middle trapezius, elbow flexors; erector spinae stabilise",
+   "equip": "Barbell",
+   "setup": [
+    "Stand with the feet shoulder-width apart, knees slightly bent, and grip the bar with the palms up (supinated), hands shoulder-width apart.",
+    "Hinge at the hips with a flat back until the torso is close to parallel to the floor."
+   ],
+   "steps": [
+    "Row the bar towards the lower ribs, keeping it close to the body.",
+    "Squeeze the shoulder blades together.",
+    "Lower under control to straight arms."
+   ],
+   "breathe": "Out as you row, in as you lower.",
+   "mistakes": [
+    [
+     "Rounding the lower back",
+     "Keep a neutral spine or use a lighter weight."
+    ],
+    [
+     "Standing up with each rep",
+     "Keep the torso angle fixed."
+    ],
+    [
+     "Bending at the waist instead of hinging",
+     "Push the hips back."
+    ]
+   ],
+   "cues": [
+    "Hips back, flat back",
+    "Bar to the lower ribs",
+    "Torso still"
+   ],
+   "easier": "Dumbbell row or a chest-supported row.",
+   "harder": "A heavier bar, a pause at the top.",
+   "watch": "A barbell is bilateral, so a stronger side can take over. Dumbbells make each side carry its own load. The torso parallel to the floor gives a longer moment arm and more range."
+  },
+  {
+   "slug": "close-grip-lat-pulldown",
+   "name": "Close-grip lat pull-down",
+   "group": "Back",
+   "mm": [
+    "Close-grip lat pull-down"
+   ],
+   "muscles": "Latissimus dorsi (shoulder extension), elbow flexors",
+   "equip": "Lat pull-down machine with a close or V-handle",
+   "setup": [
+    "Lock the thighs fully under the pad with the feet flat and the lower legs vertical.",
+    "Take a neutral or underhand close grip and sit tall."
+   ],
+   "steps": [
+    "Pull the handle down to the upper chest, driving the elbows down and back.",
+    "Squeeze, then let the bar rise under control."
+   ],
+   "breathe": "Out as you pull, in as you return.",
+   "mistakes": [
+    [
+     "Swinging the torso",
+     "Keep the torso upright."
+    ],
+    [
+     "Shrugging",
+     "Pull the elbows to the pockets."
+    ],
+    [
+     "Pulling behind the neck",
+     "Pull to the chest."
+    ]
+   ],
+   "cues": [
+    "Thighs locked",
+    "Elbows to the pockets",
+    "Chest to the handle"
+   ],
+   "easier": "Lighter weight or an assisted machine.",
+   "harder": "Slower return, pull-up progressions.",
+   "watch": "A close grip loads shoulder extension, while the wide grip loads shoulder adduction. Anchoring the thighs transfers force up the kinetic chain and keeps the pelvis on the seat."
+  },
+  {
+   "slug": "chin-up",
+   "name": "Chin-up",
+   "group": "Back",
+   "mm": [
+    "Chin-up"
+   ],
+   "muscles": "Latissimus dorsi (shoulder extension), biceps, brachialis",
+   "equip": "Pull-up bar or an assisted machine",
+   "setup": [
+    "Take a narrow underhand (supinated) grip, hands about shoulder-width.",
+    "Bend the knees and cross the feet.",
+    "Start from a dead hang with the shoulders slightly active."
+   ],
+   "steps": [
+    "Pull the elbows down and back until the chin is over the bar.",
+    "Pause, then lower under control to straight arms."
+   ],
+   "breathe": "Out as you pull, in as you lower.",
+   "mistakes": [
+    [
+     "Swinging or kicking",
+     "Keep the body still; cross the feet."
+    ],
+    [
+     "Half reps",
+     "Lower to straight arms."
+    ],
+    [
+     "Chin poking forward",
+     "Keep the head neutral."
+    ]
+   ],
+   "cues": [
+    "Elbows down and back",
+    "Chin over the bar",
+    "Slow lowering"
+   ],
+   "easier": "An assisted machine, a band or lat pull-downs.",
+   "harder": "Slower lowering, weight on a belt.",
+   "watch": "The underhand grip is easier because the strongest elbow flexor is in its best position. For clients who cannot supinate, use a neutral (hammer) grip and work on mobility."
+  },
+  {
+   "slug": "pull-up",
+   "name": "Pull-up",
+   "group": "Back",
+   "mm": [
+    "Pull-up"
+   ],
+   "muscles": "Latissimus dorsi (shoulder adduction), biceps, lower trapezius stabilises",
+   "equip": "Pull-up bar or an assisted machine",
+   "setup": [
+    "Take an overhand (pronated) grip wider than the shoulders.",
+    "Bend the knees and cross the feet.",
+    "Start from a dead hang with the shoulders slightly active."
+   ],
+   "steps": [
+    "Pull the elbows down towards the sides until the chin is over the bar.",
+    "Pause, then lower to straight arms."
+   ],
+   "breathe": "Out as you pull, in as you lower.",
+   "mistakes": [
+    [
+     "Kipping or swinging",
+     "Keep the body still."
+    ],
+    [
+     "Half reps",
+     "Lower to straight arms."
+    ],
+    [
+     "Pulling behind the neck",
+     "Pull to the front."
+    ]
+   ],
+   "cues": [
+    "Elbows to the pockets",
+    "Chin over the bar",
+    "Slow lowering"
+   ],
+   "easier": "An assisted machine, a band or a wide-grip lat pull-down.",
+   "harder": "Slower lowering, weight on a belt.",
+   "watch": "A compound exercise with shoulder adduction. It is slightly more challenging than the chin-up."
+  },
+  {
+   "slug": "straight-arm-pulldown",
+   "name": "Straight-arm pulldown",
+   "group": "Back",
+   "mm": [
+    "Straight-arm pulldown"
+   ],
+   "muscles": "Latissimus dorsi (shoulder extension, isolation)",
+   "equip": "High cable pulley with a bar or rope",
+   "setup": [
+    "Stand facing the stack with the arms straight and a slight hinge forward, holding the bar overhead.",
+    "Brace the core."
+   ],
+   "steps": [
+    "Keep the elbows straight and sweep the bar down in an arc to the thighs, moving only the shoulder.",
+    "Squeeze, then let it rise slowly."
+   ],
+   "breathe": "Out as you pull down, in as you return.",
+   "mistakes": [
+    [
+     "Bending the elbows",
+     "Keep the arms straight; bending turns it into a pulldown."
+    ],
+    [
+     "Leaning back and forth",
+     "Keep the torso still."
+    ],
+    [
+     "Using a heavy weight",
+     "Light and controlled."
+    ]
+   ],
+   "cues": [
+    "Straight arms",
+    "Arc to the thighs",
+    "Torso still"
+   ],
+   "easier": "Lighter weight.",
+   "harder": "Slower tempo, a pause at the bottom.",
+   "watch": "An isolation exercise with a curved path (compound exercises have a linear path). A cam pullover machine gives a better resistance profile."
+  },
+  {
+   "slug": "machine-pullover",
+   "name": "Machine pullover (cam)",
+   "group": "Back",
+   "mm": [
+    "Machine pullover"
+   ],
+   "muscles": "Latissimus dorsi (shoulder extension, isolation); the chest works early in the range",
+   "equip": "Cam pullover machine",
+   "setup": [
+    "Sit with the back on the pad and the feet flat, with the elbows on the pads.",
+    "Set the seat so the shoulder lines up with the cam axis."
+   ],
+   "steps": [
+    "Push the pads down and forward, moving only the shoulder.",
+    "Squeeze, then return slowly."
+   ],
+   "breathe": "Out as you press, in as you return.",
+   "mistakes": [
+    [
+     "Using the arms and elbows",
+     "Keep the elbows on the pads."
+    ],
+    [
+     "Leaning back",
+     "Keep the back on the pad."
+    ],
+    [
+     "Using too much weight",
+     "Light and controlled."
+    ]
+   ],
+   "cues": [
+    "Elbows on the pads",
+    "Back on the pad",
+    "Slow return"
+   ],
+   "easier": "Lighter weight.",
+   "harder": "Slower tempo, a pause.",
+   "watch": "A cam machine with support gives the best resistance profile of the shoulder extension isolation exercises. Do not use the pullover for the chest."
+  },
+  {
+   "slug": "good-morning",
+   "name": "Good morning",
+   "group": "Back",
+   "mm": [
+    "Good morning"
+   ],
+   "muscles": "Erector spinae and multifidus (isometric); hamstrings and gluteus maximus",
+   "equip": "Barbell on the back, or light dumbbell",
+   "setup": [
+    "Place the bar on the upper back as for a back squat.",
+    "Stand with the feet hip-width apart, knees slightly bent, core braced."
+   ],
+   "steps": [
+    "Hinge at the hips, pushing them back, with a flat back until the torso is near parallel.",
+    "Drive the hips forward to stand tall."
+   ],
+   "breathe": "In as you hinge down, out as you stand.",
+   "mistakes": [
+    [
+     "Rounding the back",
+     "Stop earlier and keep the chest up."
+    ],
+    [
+     "Squatting down",
+     "Keep the knees almost fixed."
+    ],
+    [
+     "Using a heavy bar",
+     "Start with body weight or a very light bar."
+    ]
+   ],
+   "cues": [
+    "Hips back",
+    "Flat back",
+    "Chest up"
+   ],
+   "easier": "Body-weight hip hinge with the hands behind the head.",
+   "harder": "A light bar, a pause at the bottom.",
+   "watch": "The erector spinae work isometrically to hold the spine neutral. It is the hardest of these exercises for them because the load has the longest moment arm."
+  },
+  {
+   "slug": "superman",
+   "name": "Superman",
+   "group": "Back",
+   "mm": [
+    "Superman"
+   ],
+   "muscles": "Erector spinae and multifidus (spine extension), gluteus maximus",
+   "equip": "Mat",
+   "setup": [
+    "Lie face down with the arms extended overhead and the legs straight.",
+    "Keep the neck in line with the spine."
+   ],
+   "steps": [
+    "Lift the arms, chest and legs a few centimetres off the mat together.",
+    "Hold for a second.",
+    "Lower slowly."
+   ],
+   "breathe": "Breathe steadily.",
+   "mistakes": [
+    [
+     "Overarching the neck",
+     "Keep the gaze on the floor."
+    ],
+    [
+     "Swinging up",
+     "Lift slowly."
+    ],
+    [
+     "Holding the breath",
+     "Breathe throughout."
+    ]
+   ],
+   "cues": [
+    "Long and low",
+    "Neck neutral",
+    "Slow lowering"
+   ],
+   "easier": "Lift only the arms, or only the legs.",
+   "harder": "Opposite arm and leg, longer holds.",
+   "watch": "It is a spine extension exercise: the erector spinae and multifidus shorten. The opposite arm and leg variation is a good progression."
+  },
+  {
+   "slug": "reverse-back-extension",
+   "name": "Reverse back extension (floor)",
+   "group": "Back",
+   "mm": [
+    "Reverse back extension"
+   ],
+   "muscles": "Erector spinae, gluteus maximus, hamstrings",
+   "equip": "Mat or low bench",
+   "setup": [
+    "Lie face down with the hands under the forehead or on the shoulders.",
+    "Keep the legs straight and the hips on the floor."
+   ],
+   "steps": [
+    "Lift both legs a few centimetres by squeezing the glutes.",
+    "Hold for a second, then lower slowly."
+   ],
+   "breathe": "Breathe steadily.",
+   "mistakes": [
+    [
+     "Swinging the legs",
+     "Lift slowly."
+    ],
+    [
+     "Overarching the lower back",
+     "Lift only a few centimetres."
+    ],
+    [
+     "Neck lifting",
+     "Keep the neck neutral."
+    ]
+   ],
+   "cues": [
+    "Squeeze the glutes",
+    "Small and slow",
+    "Neck neutral"
+   ],
+   "easier": "Bend the knees.",
+   "harder": "Hold longer or add ankle weights.",
+   "watch": "A useful choice for clients with vertigo or a fear of height, who may not like the back extension bench."
   },
   {
    "slug": "forward-crunch",
@@ -1216,22 +2975,22 @@
    "mm": [
     "Side bend"
    ],
-   "muscles": "Obliques and quadratus lumborum on the side opposite the dumbbell",
+   "muscles": "External and internal obliques on the side you bend towards; quadratus lumborum",
    "equip": "One dumbbell",
    "setup": [
     "Stand tall with feet hip-width apart.",
-    "Hold one dumbbell in one hand, the other hand on the hip or behind the head. The muscles you are training are on the opposite side to the dumbbell."
+    "Hold one dumbbell in one hand, the other hand on the hip or behind the head. The dumbbell is held on the side opposite the muscles you are training."
    ],
    "steps": [
-    "Bend sideways towards the dumbbell, lowering it towards the knee under control.",
-    "Return to upright by contracting the side opposite the dumbbell, so the weight rises in the working phase.",
+    "Bend sideways away from the dumbbell, towards the side you are training, so the dumbbell rises.",
+    "Pause, then lower back to upright slowly.",
     "Stay in a flat plane: no leaning forwards or backwards."
    ],
    "breathe": "In as you lower, out as you return.",
    "mistakes": [
     [
      "Using two dumbbells",
-     "One dumbbell only, two would cancel each other out."
+     "The two weights balance each other like a weighing scale and there is hardly any effort. Use one dumbbell on the opposite side."
     ],
     [
      "Twisting or leaning forward",
@@ -1249,7 +3008,7 @@
    ],
    "easier": "Body weight side bends.",
    "harder": "Seated high-pulley lateral flexion with the arm over the head (the best version), or a slower tempo.",
-   "watch": "Keep the load moderate; heavy loads can compress the lower back."
+   "watch": "The weight must rise during the working phase. If the dumbbell is on the same side as the muscles, it goes down while they contract. Keep the load moderate; heavy loads compress the lower back."
   },
   {
    "slug": "side-plank",
@@ -1292,6 +3051,347 @@
    "easier": "Side plank from the knees.",
    "harder": "Lift the top leg, add hip dips.",
    "watch": "Build time gradually; stop if the shoulder or neck strains."
+  },
+  {
+   "slug": "decline-crunch",
+   "name": "Decline crunch",
+   "group": "Core",
+   "mm": [
+    "Decline crunch"
+   ],
+   "muscles": "Rectus abdominis (spine flexion)",
+   "equip": "Decline bench with anchor strap",
+   "setup": [
+    "Lie on a decline bench with the feet anchored under the pads or strap and the knees bent.",
+    "Hands lightly behind the head, elbows pointing to the ceiling."
+   ],
+   "steps": [
+    "Curl the head and shoulders up, rounding the spine; the fulcrum is in the spine.",
+    "Stop before the elbows reach the knees.",
+    "Lower slowly."
+   ],
+   "breathe": "Out as you crunch up, in as you lower.",
+   "mistakes": [
+    [
+     "Touching the elbows to the knees",
+     "That turns it into a sit-up."
+    ],
+    [
+     "Pulling on the neck",
+     "Keep the hands light."
+    ],
+    [
+     "Elbows pointing out",
+     "Keep them to the ceiling."
+    ]
+   ],
+   "cues": [
+    "Elbows to the ceiling",
+    "Round the spine",
+    "Exhale up"
+   ],
+   "easier": "A flat crunch, then an incline bench.",
+   "harder": "Hold a plate, an inverted version.",
+   "watch": "The decline gives the longest moment arm, so it is harder than the flat crunch. There is no Valsalva in abs exercises."
+  },
+  {
+   "slug": "lat-pulldown-crunch",
+   "name": "Lat pulldown crunch",
+   "group": "Core",
+   "mm": [
+    "Lat pulldown crunch"
+   ],
+   "muscles": "Rectus abdominis (spine flexion)",
+   "equip": "Lat pull-down machine with a long handle",
+   "setup": [
+    "Face away from the machine, kneel or sit, and hold the handle behind the neck (or use a sling).",
+    "The handle behind the neck blocks shoulder extension so the lats cannot help."
+   ],
+   "steps": [
+    "Curl the spine forward, rounding from the ribs to the pelvis.",
+    "Pause, then return slowly."
+   ],
+   "breathe": "Out as you crunch, in as you return.",
+   "mistakes": [
+    [
+     "Pulling with the arms",
+     "Lock the arms behind the neck."
+    ],
+    [
+     "Facing the machine",
+     "That lets the latissimus dorsi do the pulling."
+    ],
+    [
+     "Sitting up with the hips",
+     "Move only the spine."
+    ]
+   ],
+   "cues": [
+    "Face away",
+    "Handle behind the neck",
+    "Round the spine"
+   ],
+   "easier": "A lighter weight.",
+   "harder": "A heavier weight, slower tempo.",
+   "watch": "A better choice than the floor cable crunch, because the lats cannot help."
+  },
+  {
+   "slug": "crunch-cum-sit-up",
+   "name": "Crunch cum sit-up (and twisting version)",
+   "group": "Core",
+   "mm": [
+    "Crunch cum sit-up",
+    "Twisting crunch cum sit-up"
+   ],
+   "muscles": "Rectus abdominis (first half), iliopsoas (second half); obliques in the twisting version",
+   "equip": "Decline bench with anchor, or mat",
+   "setup": [
+    "Lie on a decline bench with the feet anchored and the knees bent, elbows pointing to the ceiling."
+   ],
+   "steps": [
+    "Curl up with spine flexion first (rectus abdominis).",
+    "Continue up until the elbows come towards the knees (hip flexion, iliopsoas).",
+    "Twisting version: begin the rotation from the floor and rotate right elbow to left knee, then left to right. Do all the reps on one side, then the other, not alternating."
+   ],
+   "breathe": "Out as you rise, in as you lower.",
+   "mistakes": [
+    [
+     "Jerking up",
+     "Control the movement."
+    ],
+    [
+     "Adding the twist after the crunch",
+     "Begin the rotation from the floor so it happens with the spine flexion."
+    ],
+    [
+     "Alternating sides",
+     "Do one side first, so the abs and hip flexors rest on the other side."
+    ]
+   ],
+   "cues": [
+    "Curl, then sit",
+    "Begin the twist from the floor",
+    "One side at a time"
+   ],
+   "easier": "A flat crunch.",
+   "harder": "Hold a plate, a decline.",
+   "watch": "This is two exercises in one, with two fulcrums (the spine and the hip) and two prime movers in turn."
+  },
+  {
+   "slug": "hanging-reverse-crunch",
+   "name": "Hanging reverse crunch",
+   "group": "Core",
+   "mm": [
+    "Hanging reverse crunch"
+   ],
+   "muscles": "Rectus abdominis, iliopsoas (during the leg raise)",
+   "equip": "Pull-up bar or captain's chair",
+   "setup": [
+    "Hang from the bar with the arms straight and the shoulders slightly active.",
+    "Start with the legs straight or slightly bent."
+   ],
+   "steps": [
+    "Raise the legs to about parallel (a leg raise).",
+    "Then curl the pelvis towards the ribs, bringing the knees towards the chest.",
+    "Lower slowly."
+   ],
+   "breathe": "Out as you lift, in as you lower.",
+   "mistakes": [
+    [
+     "Swinging",
+     "Control the tempo."
+    ],
+    [
+     "Using the arms",
+     "Keep the shoulders down."
+    ],
+    [
+     "Lowering too fast",
+     "Control the descent."
+    ]
+   ],
+   "cues": [
+    "Legs, then curl",
+    "No swinging",
+    "Slow lowering"
+   ],
+   "easier": "An incline reverse crunch on a bench.",
+   "harder": "Straighter legs, slower tempo.",
+   "watch": "It is a leg raise followed by a reverse crunch, the hardest version because the line of force passes through the heels."
+  },
+  {
+   "slug": "high-pulley-lateral-flexion",
+   "name": "High-pulley lateral flexion (seated)",
+   "group": "Core",
+   "mm": [
+    "High-pulley lateral flexion"
+   ],
+   "muscles": "Obliques (external and internal) of the same side as the movement",
+   "equip": "High cable pulley, bench",
+   "setup": [
+    "Sit side-on to the stack on a bench so the pelvis does not wobble, with the cable parallel to the floor at the start.",
+    "Hold the handle in the hand nearer the stack, with the arm over the head to lengthen the moment arm and lock the arm so the lats cannot help."
+   ],
+   "steps": [
+    "Bend the trunk sideways away from the stack against the pull.",
+    "Pause, then return slowly."
+   ],
+   "breathe": "Out as you bend, in as you return.",
+   "mistakes": [
+    [
+     "Twisting the trunk",
+     "Keep the shoulders and hips facing forward."
+    ],
+    [
+     "Using the arm to pull",
+     "Keep the arm over the head."
+    ],
+    [
+     "Sitting without support",
+     "Sit on a bench."
+    ]
+   ],
+   "cues": [
+    "Arm over the head",
+    "Bend straight sideways",
+    "Slow return"
+   ],
+   "easier": "A lighter weight.",
+   "harder": "A heavier load, slower tempo.",
+   "watch": "The best version of this exercise. The slides list it in the advanced schedule at 6 to 8 RM."
+  },
+  {
+   "slug": "sideways-back-extension",
+   "name": "Sideways back extension bench",
+   "group": "Core",
+   "mm": [
+    "Sideways back extension"
+   ],
+   "muscles": "Obliques (lateral flexion against gravity)",
+   "equip": "Back extension bench",
+   "setup": [
+    "Stand with the side of the thigh on the pad and the side of the lower leg against the other anchor. The pad must be below the hip level.",
+    "Hug a plate or hold a dumbbell or kettlebell against the chest; do not hold a weight with the arm hanging."
+   ],
+   "steps": [
+    "Start with the body bent down towards the floor and lift the trunk up until it is in line with the legs.",
+    "Go only up from the start position (the concentric against gravity).",
+    "Lower slowly and switch sides."
+   ],
+   "breathe": "Out as you lift, in as you lower.",
+   "mistakes": [
+    [
+     "Going too far down",
+     "It overstretches and does not meet the concentric criteria."
+    ],
+    [
+     "Hyperextending or leaning past the line",
+     "Stop in a straight line."
+    ],
+    [
+     "Holding the weight with the arm hanging",
+     "Hug the plate against the chest."
+    ]
+   ],
+   "cues": [
+    "Up only",
+    "Stop in line",
+    "Hug the plate"
+   ],
+   "easier": "Body weight only.",
+   "harder": "A plate at the chest.",
+   "watch": "Train the other side by switching sides on the bench."
+  },
+  {
+   "slug": "plank",
+   "name": "Plank",
+   "group": "Core",
+   "mm": [
+    "Plank"
+   ],
+   "muscles": "Rectus abdominis, transversus abdominis, quadriceps (isometric)",
+   "equip": "Mat",
+   "setup": [
+    "Lie face down and place the forearms on the floor with the elbows under the shoulders (the upper arm at 90 degrees).",
+    "Feet at 90 degrees, hip-width apart.",
+    "Keep the head, shoulders, hips, knees and ankles in one line with a neutral neck."
+   ],
+   "steps": [
+    "Lift the body off the floor on the forearms and toes.",
+    "Hold the straight line with no sagging or raised hips for 15 to 45 seconds.",
+    "Lower with control."
+   ],
+   "breathe": "Breathe steadily.",
+   "mistakes": [
+    [
+     "Hips sagging or raised",
+     "Keep one line from head to ankles."
+    ],
+    [
+     "Neck hyperextended or chin tucked",
+     "Keep the neck neutral."
+    ],
+    [
+     "Elbows too far forward or back",
+     "Place them directly under the shoulders."
+    ]
+   ],
+   "cues": [
+    "One straight line",
+    "Elbows under the shoulders",
+    "Breathe"
+   ],
+   "easier": "Knees on the floor, or hands on a bench.",
+   "harder": "Lift a leg, then also the opposite hand, or use a Swiss ball or Bosu ball.",
+   "watch": "Harder versions narrow the base of support (the rule of stability). Place any added weight over the low back and hips together, not on one spot."
+  },
+  {
+   "slug": "deadlift",
+   "name": "Deadlift (regular)",
+   "group": "Legs",
+   "mm": [
+    "Deadlift"
+   ],
+   "muscles": "Gluteus maximus, adductor magnus, quadriceps (prime movers); hamstrings assist; erector spinae and core stabilise",
+   "equip": "Barbell and plates (or a trap bar or kettlebell)",
+   "setup": [
+    "Stand with the bar over the middle of the foot, feet hip-width apart.",
+    "Hinge and bend the knees to grip the bar just outside the legs, shoulders slightly in front of the bar.",
+    "Chest up, spine neutral, lats tight (imagine bending the bar around the legs), take a breath and brace."
+   ],
+   "steps": [
+    "Push the floor away: legs and hips drive, the hips and shoulders rise together.",
+    "Keep the bar in contact with the legs the whole way up.",
+    "Stand tall by squeezing the glutes; do not lean back at the top.",
+    "Lower by pushing the hips back first, then bending the knees once the bar passes them. Reset between reps rather than bouncing off the floor."
+   ],
+   "breathe": "Big breath and brace before each rep; breathe out at the top or after the lockout.",
+   "mistakes": [
+    [
+     "Rounding the back",
+     "Reset, lighten the load, and brace harder before the pull."
+    ],
+    [
+     "Bar drifting away from the body",
+     "Keep the bar against the legs."
+    ],
+    [
+     "Hips shooting up first",
+     "Push the floor away and lift hips and chest together."
+    ],
+    [
+     "Leaning back at lockout",
+     "Finish by squeezing the glutes; stand tall, not backwards."
+    ]
+   ],
+   "cues": [
+    "Push the floor away",
+    "Bar scrapes the legs",
+    "Proud chest"
+   ],
+   "easier": "Kettlebell or trap-bar deadlift, or a hip-hinge drill with a dowel.",
+   "harder": "Heavier loads, paused deadlifts, deficit pulls.",
+   "watch": "Learn the hip hinge before adding load. Avoid testing maximum weights with general-population clients. Use straps or a mixed grip when grip limits the set."
   },
   {
    "slug": "back-squat",
@@ -1506,7 +3606,8 @@
    "equip": "Stable box or bench (about knee height), dumbbells optional",
    "setup": [
     "Stand facing a stable box about knee height, ideally next to a wall or rail.",
-    "Place the whole foot on the box."
+    "Place the whole foot on the box.",
+    "The course demo uses a tall box (about 3 feet) beside a wall so the resting leg can hang without touching the floor, giving a greater range. With clients start at knee height or lower."
    ],
    "steps": [
     "Drive through the heel of the leading foot to stand tall on top of the box; the other leg should not push off the floor.",
@@ -2032,6 +4133,538 @@
    "easier": "Light weights.",
    "harder": "Pauses at the top, slower tempo.",
    "watch": "Because the knee is bent, this version loads the soleus more than the standing version."
+  },
+  {
+   "slug": "overhead-squat",
+   "name": "Overhead squat",
+   "group": "Legs",
+   "mm": [
+    "Overhead squat"
+   ],
+   "muscles": "Quadriceps, gluteus maximus, adductor magnus; shoulders, upper back and core stabilise",
+   "equip": "Barbell or a dowel",
+   "setup": [
+    "Hold the bar overhead with a wide grip, arms locked, the bar over the middle of the foot.",
+    "Feet shoulder-width, toes slightly out, core braced.",
+    "Use a dowel or light bar to learn it."
+   ],
+   "steps": [
+    "Sit down and back with the chest up and the bar over the mid-foot.",
+    "Descend as far as the mobility and back allow.",
+    "Drive up through the whole foot."
+   ],
+   "breathe": "Breathe in and brace before descending.",
+   "mistakes": [
+    [
+     "Bar drifting forward",
+     "Keep it over the mid-foot."
+    ],
+    [
+     "Rounding the back",
+     "Stop earlier and work on mobility."
+    ],
+    [
+     "Arms bending",
+     "Keep the arms locked."
+    ]
+   ],
+   "cues": [
+    "Bar over mid-foot",
+    "Arms locked",
+    "Chest up"
+   ],
+   "easier": "Goblet squat or a dowel overhead squat.",
+   "harder": "Slower tempo, a light bar.",
+   "watch": "The centre of gravity is higher, so the lift is less stable and needs good hip, ankle and shoulder mobility. It is an advanced skill."
+  },
+  {
+   "slug": "hack-squat",
+   "name": "Hack squat (machine)",
+   "group": "Legs",
+   "mm": [
+    "Hack squat"
+   ],
+   "muscles": "Quadriceps, gluteus maximus",
+   "equip": "Hack squat machine",
+   "setup": [
+    "Set the shoulders under the pads and the back flat against the pad.",
+    "Place the feet shoulder-width on the platform, toes slightly out."
+   ],
+   "steps": [
+    "Release the safety, lower until the thighs are about parallel.",
+    "Press through the whole foot to stand."
+   ],
+   "breathe": "In as you lower, out as you press.",
+   "mistakes": [
+    [
+     "Heels lifting",
+     "Move the feet slightly higher."
+    ],
+    [
+     "Knees caving",
+     "Push them out over the toes."
+    ],
+    [
+     "Locking the knees",
+     "Stop just short of lockout."
+    ]
+   ],
+   "cues": [
+    "Back on the pad",
+    "Knees follow the toes",
+    "Control the lowering"
+   ],
+   "easier": "A lighter load or a leg press.",
+   "harder": "Slower tempo.",
+   "watch": "The machine runs on rods, so the line of force is parallel to the guide rods and the balance demand drops. V-squat and pendulum squat machines work similarly; the pendulum swings on an arc."
+  },
+  {
+   "slug": "smith-machine-squat",
+   "name": "Smith machine squat",
+   "group": "Legs",
+   "mm": [
+    "Smith machine squat"
+   ],
+   "muscles": "Quadriceps, gluteus maximus; foot position changes the emphasis",
+   "equip": "Smith machine",
+   "setup": [
+    "Place the bar on the upper back as for a back squat and unlock it.",
+    "Choose your foot position: feet under the bar targets the quadriceps; feet forward of the bar shifts the work to the gluteals and hamstrings."
+   ],
+   "steps": [
+    "Lower until the thighs are parallel.",
+    "Press up through the whole foot."
+   ],
+   "breathe": "In as you lower, out as you press.",
+   "mistakes": [
+    [
+     "Feet too far forward for the aim",
+     "Match the foot position to the target."
+    ],
+    [
+     "Rounding the back",
+     "Keep the chest up."
+    ],
+    [
+     "Heels lifting",
+     "Move the feet back slightly."
+    ]
+   ],
+   "cues": [
+    "Feet under the bar for quads",
+    "Chest up",
+    "Control the lowering"
+   ],
+   "easier": "A lighter load.",
+   "harder": "Slower tempo, pause.",
+   "watch": "The bar moves on a fixed path, so the balance demand drops. The foot-position effect follows standard exercise science; confirm the details in the practical sessions."
+  },
+  {
+   "slug": "belt-squat",
+   "name": "Belt squat",
+   "group": "Legs",
+   "mm": [
+    "Belt squat"
+   ],
+   "muscles": "Quadriceps, gluteus maximus, adductor magnus",
+   "equip": "Belt squat machine or a belt with a weight",
+   "setup": [
+    "Fasten the belt around the hips so the load hangs from the hips, not the spine.",
+    "Feet shoulder-width, toes slightly out."
+   ],
+   "steps": [
+    "Lower into a squat until the thighs are parallel.",
+    "Drive up through the whole foot."
+   ],
+   "breathe": "In as you lower, out as you stand.",
+   "mistakes": [
+    [
+     "Leaning forward",
+     "Keep the chest up."
+    ],
+    [
+     "Knees caving",
+     "Push them out."
+    ],
+    [
+     "Heels lifting",
+     "Keep the weight through the whole foot."
+    ]
+   ],
+   "cues": [
+    "Chest up",
+    "Knees out",
+    "Whole foot"
+   ],
+   "easier": "A lighter load.",
+   "harder": "Slower tempo.",
+   "watch": "Because the load hangs from the belt, the spine is not loaded, which makes it a good option for clients with back problems."
+  },
+  {
+   "slug": "reverse-lunge",
+   "name": "Reverse lunge",
+   "group": "Legs",
+   "mm": [
+    "Reverse lunge"
+   ],
+   "muscles": "Quadriceps, gluteus maximus; gluteus medius and minimus stabilise",
+   "equip": "Body weight or dumbbells",
+   "setup": [
+    "Stand tall with the feet hip-width apart, core braced."
+   ],
+   "steps": [
+    "Step one foot back and lower the back knee towards the floor.",
+    "Keep the front shin about vertical and the torso upright.",
+    "Push through the front foot to return to standing."
+   ],
+   "breathe": "In as you step back, out as you push up.",
+   "mistakes": [
+    [
+     "Front knee collapsing",
+     "Keep it in line with the middle toes."
+    ],
+    [
+     "Leaning forward",
+     "Stand tall."
+    ],
+    [
+     "Short step",
+     "Take a long enough step for both knees to reach about 90 degrees."
+    ]
+   ],
+   "cues": [
+    "Step back, stay tall",
+    "Knee over the middle toes",
+    "Push through the front foot"
+   ],
+   "easier": "Hold a support, smaller range.",
+   "harder": "Dumbbells, a slower tempo.",
+   "watch": "The working leg stays in place and the other foot moves, so balance is easier. It is a stepping stone to the step-up."
+  },
+  {
+   "slug": "walking-lunge",
+   "name": "Walking lunge",
+   "group": "Legs",
+   "mm": [
+    "Walking lunge"
+   ],
+   "muscles": "Quadriceps, gluteus maximus; gluteus medius and minimus stabilise",
+   "equip": "Body weight or dumbbells, a clear walkway",
+   "setup": [
+    "Stand tall with the feet hip-width apart, core braced.",
+    "Clear a walkway of about 10 metres."
+   ],
+   "steps": [
+    "Step forward and lower the back knee towards the floor.",
+    "Push off the front foot and step the back foot through into the next lunge."
+   ],
+   "breathe": "In as you lower, out as you push.",
+   "mistakes": [
+    [
+     "Short or long steps",
+     "Find the stride where both knees reach about 90 degrees."
+    ],
+    [
+     "Front knee collapsing",
+     "Keep it over the middle toes."
+    ],
+    [
+     "Leaning forward",
+     "Stay tall."
+    ]
+   ],
+   "cues": [
+    "Long, steady steps",
+    "Tall chest",
+    "Knee over toes"
+   ],
+   "easier": "Static lunge or a reverse lunge.",
+   "harder": "Dumbbells, a slower tempo.",
+   "watch": "The eccentric phase is like the dynamic lunge and the concentric phase like the static lunge. Clients need good balance and a clear path."
+  },
+  {
+   "slug": "pistol-squat",
+   "name": "Pistol squat",
+   "group": "Legs",
+   "mm": [
+    "Pistol squat"
+   ],
+   "muscles": "Quadriceps, gluteus maximus, gluteus medius and minimus",
+   "equip": "Body weight, a support or a box",
+   "setup": [
+    "Stand on one leg with the other leg held out in front.",
+    "Hold a support or a TRX at first."
+   ],
+   "steps": [
+    "Sit back and lower into a deep single-leg squat.",
+    "Stand up on the one leg."
+   ],
+   "breathe": "In as you lower, out as you stand.",
+   "mistakes": [
+    [
+     "Heel lifting",
+     "Work on ankle mobility, or hold a small plate."
+    ],
+    [
+     "Knee collapsing",
+     "Keep it over the toes."
+    ],
+    [
+     "Falling back",
+     "Use a support."
+    ]
+   ],
+   "cues": [
+    "Reach forward",
+    "Knee over the toes",
+    "Control"
+   ],
+   "easier": "Squat to a box with the support.",
+   "harder": "Remove the support, add a weight.",
+   "watch": "An advanced exercise that needs mobility, balance and strength. Not a first choice for most general-population clients."
+  },
+  {
+   "slug": "cable-pull-through",
+   "name": "Cable pull-through",
+   "group": "Legs",
+   "mm": [
+    "Cable pull-through"
+   ],
+   "muscles": "Gluteus maximus (hip extension), hamstrings",
+   "equip": "Low cable pulley with a rope",
+   "setup": [
+    "Face away from the low pulley with the rope between the legs, feet shoulder-width, a few steps from the stack.",
+    "Hold the rope between the thighs."
+   ],
+   "steps": [
+    "Hinge back, pushing the hips back with a flat back and a slight knee bend.",
+    "Drive the hips forward to stand tall, squeezing the glutes."
+   ],
+   "breathe": "In as you hinge, out as you stand.",
+   "mistakes": [
+    [
+     "Squatting",
+     "Keep the knees almost fixed."
+    ],
+    [
+     "Rounding the back",
+     "Keep the chest up."
+    ],
+    [
+     "Leaning back at the top",
+     "Stand tall."
+    ]
+   ],
+   "cues": [
+    "Hips back",
+    "Squeeze the glutes",
+    "Flat back"
+   ],
+   "easier": "A lighter weight.",
+   "harder": "A slower tempo, a pause at the top.",
+   "watch": "An isolation exercise for hip extension, and a good way to teach the hip hinge."
+  },
+  {
+   "slug": "glute-kickback",
+   "name": "Glute kickback",
+   "group": "Legs",
+   "mm": [
+    "Glute kickback"
+   ],
+   "muscles": "Gluteus maximus",
+   "equip": "Cable with an ankle cuff, or a cam machine",
+   "setup": [
+    "Attach the ankle cuff to the low pulley and hold the stack or a rail.",
+    "Stand slightly forward with the supporting leg slightly bent, back flat."
+   ],
+   "steps": [
+    "Extend the working leg back by squeezing the glute, with the back kept flat.",
+    "Pause, then return slowly."
+   ],
+   "breathe": "Out as you kick back, in as you return.",
+   "mistakes": [
+    [
+     "Arching the lower back",
+     "Limit the range to where the back stays flat."
+    ],
+    [
+     "Swinging the leg",
+     "Slow down."
+    ],
+    [
+     "Leaning forward",
+     "Stay tall."
+    ]
+   ],
+   "cues": [
+    "Back flat",
+    "Squeeze the glute",
+    "Small and slow"
+   ],
+   "easier": "A body-weight kickback on all fours.",
+   "harder": "A heavier weight, a pause.",
+   "watch": "An isolation exercise for hip extension. Keep the lower back still."
+  },
+  {
+   "slug": "calf-press",
+   "name": "Calf press (leg press machine)",
+   "group": "Legs",
+   "mm": [
+    "Calf press"
+   ],
+   "muscles": "Gastrocnemius, soleus",
+   "equip": "Leg press machine",
+   "setup": [
+    "Sit in the leg press with the toes on the lower edge of the platform and the legs straight.",
+    "Keep the knees extended, not locked hard."
+   ],
+   "steps": [
+    "Press the toes down to rise onto the balls of the feet.",
+    "Pause, then let the heels drop slowly into a stretch."
+   ],
+   "breathe": "Breathe normally.",
+   "mistakes": [
+    [
+     "Bending the knees",
+     "Keep the legs straight."
+    ],
+    [
+     "Bouncing",
+     "Slow and controlled."
+    ],
+    [
+     "Short range",
+     "Use the full range."
+    ]
+   ],
+   "cues": [
+    "Legs straight",
+    "Full range",
+    "Slow stretch"
+   ],
+   "easier": "A lighter load.",
+   "harder": "A single-leg press, slower tempo.",
+   "watch": "It uses the leg press machine, with the toes on the platform edge and the knees straight, so it works like a standing calf raise."
+  },
+  {
+   "slug": "toe-raise",
+   "name": "Toe raise",
+   "group": "Legs",
+   "mm": [
+    "Toe raise"
+   ],
+   "muscles": "Tibialis anterior",
+   "equip": "Tibia trainer, or a cable with an incline bench",
+   "setup": [
+    "Sit or lean so the heels are on the floor and the toes can lift, with the resistance over the top of the foot."
+   ],
+   "steps": [
+    "Lift the toes up towards the shins as far as possible.",
+    "Pause, then lower slowly."
+   ],
+   "breathe": "Breathe normally.",
+   "mistakes": [
+    [
+     "Using the knees",
+     "Keep the legs still."
+    ],
+    [
+     "Short range",
+     "Lift fully."
+    ],
+    [
+     "Bouncing",
+     "Slow and controlled."
+    ]
+   ],
+   "cues": [
+    "Toes to the shins",
+    "Slow lowering",
+    "Full range"
+   ],
+   "easier": "No weight.",
+   "harder": "A heavier load.",
+   "watch": "A useful counterpart to the calf raises."
+  },
+  {
+   "slug": "seated-abduction-machine",
+   "name": "Seated hip abduction machine",
+   "group": "Legs",
+   "mm": [
+    "Seated abduction machine"
+   ],
+   "muscles": "Gluteus maximus (horizontal fibres); gluteus medius and minimus assist",
+   "equip": "Seated hip abduction machine",
+   "setup": [
+    "Sit with the back flat on the pad and the pads on the outer thighs, in a comfortable starting position."
+   ],
+   "steps": [
+    "Push the legs apart against the pads.",
+    "Pause, then return slowly."
+   ],
+   "breathe": "Out as you push apart, in as you return.",
+   "mistakes": [
+    [
+     "Starting too wide",
+     "Set a comfortable range."
+    ],
+    [
+     "Jerking",
+     "Smooth tempo."
+    ],
+    [
+     "Leaning forward",
+     "Keep the back on the pad."
+    ]
+   ],
+   "cues": [
+    "Push apart",
+    "Slow return",
+    "Back on the pad"
+   ],
+   "easier": "Lighter weight.",
+   "harder": "Slower tempo, a pause.",
+   "watch": "The seated machine works in the horizontal plane, unlike the standing cable version in the frontal plane. The class wording on the gluteus maximus fibres is a point to confirm."
+  },
+  {
+   "slug": "cable-hip-adduction",
+   "name": "Cable hip adduction",
+   "group": "Legs",
+   "mm": [
+    "Cable hip adduction"
+   ],
+   "muscles": "Adductors (adductor magnus, longus, brevis)",
+   "equip": "Low cable pulley with an ankle strap",
+   "setup": [
+    "Attach the strap to the ankle nearer the stack and stand side-on, holding the stack or a rail, standing tall on the supporting leg."
+   ],
+   "steps": [
+    "Move the working leg across in front of the supporting leg, toes forward.",
+    "Pause, then return slowly."
+   ],
+   "breathe": "Out as the leg crosses, in as it returns.",
+   "mistakes": [
+    [
+     "Leaning away",
+     "Stay tall."
+    ],
+    [
+     "Swinging",
+     "Lighter weight, slow tempo."
+    ],
+    [
+     "Rotating the hip",
+     "Keep the toes forward."
+    ]
+   ],
+   "cues": [
+    "Stay tall",
+    "Toes forward",
+    "Slow return"
+   ],
+   "easier": "A lighter weight or a band.",
+   "harder": "Slower tempo.",
+   "watch": "The standing cable version works in the frontal plane. The seated adductor machine works in the horizontal plane."
   }
  ]
 }
