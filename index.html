@@ -347,9 +347,9 @@ function setView(v,save){document.body.classList.toggle('cards',v==='cards');vw.
 let sv=null;try{sv=localStorage.getItem('view')}catch(e){}
 setView(sv||(matchMedia('(max-width:760px)').matches?'cards':'table'),false);
 vw.addEventListener('click',e=>{const b=e.target.closest('button');if(b)setView(b.dataset.v,true)});
-/* table view: hide or show the Origin/Insertion and Remarks columns (remembered) */
+/* table view: Origin/Insertion and Remarks columns are hidden by default; the choice is remembered */
 function setCol(cls,btn,label,hidden,save){document.body.classList.toggle(cls,hidden);btn.setAttribute('aria-pressed',!hidden);btn.textContent=label+': '+(hidden?'Hidden':'Shown');if(save){try{localStorage.setItem(cls,hidden?'1':'0')}catch(e){}}}
-[['hide-oi','toi','Origin and insertion'],['hide-rem','trm','Remarks']].forEach(([cls,id,label])=>{const b=document.getElementById(id);let h=false;try{h=localStorage.getItem(cls)==='1'}catch(e){}setCol(cls,b,label,h,false);b.onclick=()=>setCol(cls,b,label,!document.body.classList.contains(cls),true)});
+[['hide-oi','toi','Origin and insertion'],['hide-rem','trm','Remarks']].forEach(([cls,id,label])=>{const b=document.getElementById(id);let h=true;try{const v=localStorage.getItem(cls);if(v!==null)h=v==='1'}catch(e){}setCol(cls,b,label,h,false);b.onclick=()=>setCol(cls,b,label,!document.body.classList.contains(cls),true)});
 const dmb=document.getElementById('dmb');
 dmb.onclick=()=>{const d=dmb.closest('.disc');const o=d.classList.toggle('open');dmb.textContent=o?'Less':'More';dmb.setAttribute('aria-expanded',o)};
 tb.addEventListener('click',e=>{const b=e.target.closest('.dtb');if(b){const r=b.closest('tr');if(b.classList.contains('rtb')){const o=r.classList.toggle('ropen');b.textContent=o?'Hide remarks':'Remarks'}else{const o=r.classList.toggle('dopen');b.textContent=o?'Hide details':'Details'}}});
