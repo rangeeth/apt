@@ -132,6 +132,13 @@ footer{padding:10px 12px}
 #bp .chip[data-b=Abdominals]{--cf:#1a1a1a}
 #bp .chip[data-b=Legs]{--c:#e0592a}#bp .chip[data-b=Back]{--c:#2f6fed}#bp .chip[data-b=Chest]{--c:#1f9d55}#bp .chip[data-b=Shoulders]{--c:#0e9aa7}#bp .chip[data-b=Abdominals]{--c:#e09f1f}#bp .chip[data-b=Arms]{--c:#8b5cf6}
 body:not(.cards) #expd{display:none}
+body.cards .tbtog{display:none}
+body:not(.cards).hide-oi .oi,body:not(.cards).hide-oi col.oi{display:none}
+body:not(.cards).hide-rem .rem,body:not(.cards).hide-rem .remh,body:not(.cards).hide-rem col.rc{display:none}
+body.hide-rem:not(.cards) #exp{display:none}
+body:not(.cards).hide-oi table{min-width:1435px}
+body:not(.cards).hide-rem table{min-width:1345px}
+body:not(.cards).hide-oi.hide-rem table{min-width:1005px}
 tr.b-Legs{--bar:#e0592a}tr.b-Back{--bar:#2f6fed}tr.b-Chest{--bar:#1f9d55}tr.b-Shoulders{--bar:#0e9aa7}tr.b-Abdominals{--bar:#e09f1f}tr.b-Arms{--bar:#8b5cf6}
 body{background:var(--page);font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;-webkit-font-smoothing:antialiased;letter-spacing:-.003em}
 header{max-width:1500px;margin:0 auto;padding:28px 24px 6px}
@@ -253,6 +260,7 @@ body.cards .wrap{padding:0 12px 18px}
 <div class="ctl">
 <select id="art" aria-label="Articulation"><option value="">All articulations</option><option>Uniarticular</option><option>Biarticular</option><option>Triarticular</option><option>Multiarticular</option></select>
 <button class="btn" id="expd" type="button">Expand all details</button><button class="btn" id="exp" type="button">Expand all remarks</button>
+<button class="btn tbtog" id="toi" type="button" aria-pressed="true" title="Show or hide the Origin and Insertion columns">Origin and insertion: Shown</button><button class="btn tbtog" id="trm" type="button" aria-pressed="true" title="Show or hide the Remarks column">Remarks: Shown</button>
 <button class="btn" id="fw" type="button" aria-pressed="true" title="Use the full browser width">Full width: On</button>
 <div class="seg" id="vw" role="group" aria-label="View"><button type="button" data-v="cards">Cards</button><button type="button" data-v="table">Table</button></div>
 <span id="count"></span>
@@ -261,7 +269,7 @@ body.cards .wrap{padding:0 12px 18px}
 <div class="legend">* after an exercise = not listed for that function in the course slides (added from standard training knowledge). [General] in remarks = standard anatomy / biomechanics knowledge, not from the slides. Articulation = number of joints the muscle crosses (the classification used here; confirm against the course material).</div>
 </header>
 <div class="wrap"><table>
-<colgroup><col style="width:90px"><col style="width:130px"><col style="width:150px"><col class="oi" style="width:170px"><col class="oi" style="width:170px"><col style="width:105px"><col style="width:140px"><col style="width:200px"><col style="width:190px"><col style="width:430px"></colgroup><thead><tr><th rowspan="2">Body Part</th><th colspan="2">Muscle</th><th rowspan="2" class="oi">Origin</th><th rowspan="2" class="oi">Insertion</th><th rowspan="2">Articulation</th><th rowspan="2">Function</th><th colspan="2">Exercises</th><th rowspan="2">Remarks</th></tr>
+<colgroup><col style="width:90px"><col style="width:130px"><col style="width:150px"><col class="oi" style="width:170px"><col class="oi" style="width:170px"><col style="width:105px"><col style="width:140px"><col style="width:200px"><col style="width:190px"><col class="rc" style="width:430px"></colgroup><thead><tr><th rowspan="2">Body Part</th><th colspan="2">Muscle</th><th rowspan="2" class="oi">Origin</th><th rowspan="2" class="oi">Insertion</th><th rowspan="2">Articulation</th><th rowspan="2">Function</th><th colspan="2">Exercises</th><th rowspan="2" class="remh">Remarks</th></tr>
 <tr><th>Muscle Group</th><th>Muscle</th><th>Compound Exercises</th><th>Isolation Exercises</th></tr></thead>
 <tbody id="tb"></tbody></table></div>
 <footer>Built from the Body Part course slide decks 1 to 5. For study use. <span class="ver" title="datestamp.time#revision">__VERSION__</span></footer>
@@ -339,6 +347,9 @@ function setView(v,save){document.body.classList.toggle('cards',v==='cards');vw.
 let sv=null;try{sv=localStorage.getItem('view')}catch(e){}
 setView(sv||(matchMedia('(max-width:760px)').matches?'cards':'table'),false);
 vw.addEventListener('click',e=>{const b=e.target.closest('button');if(b)setView(b.dataset.v,true)});
+/* table view: hide or show the Origin/Insertion and Remarks columns (remembered) */
+function setCol(cls,btn,label,hidden,save){document.body.classList.toggle(cls,hidden);btn.setAttribute('aria-pressed',!hidden);btn.textContent=label+': '+(hidden?'Hidden':'Shown');if(save){try{localStorage.setItem(cls,hidden?'1':'0')}catch(e){}}}
+[['hide-oi','toi','Origin and insertion'],['hide-rem','trm','Remarks']].forEach(([cls,id,label])=>{const b=document.getElementById(id);let h=false;try{h=localStorage.getItem(cls)==='1'}catch(e){}setCol(cls,b,label,h,false);b.onclick=()=>setCol(cls,b,label,!document.body.classList.contains(cls),true)});
 const dmb=document.getElementById('dmb');
 dmb.onclick=()=>{const d=dmb.closest('.disc');const o=d.classList.toggle('open');dmb.textContent=o?'Less':'More';dmb.setAttribute('aria-expanded',o)};
 tb.addEventListener('click',e=>{const b=e.target.closest('.dtb');if(b){const r=b.closest('tr');if(b.classList.contains('rtb')){const o=r.classList.toggle('ropen');b.textContent=o?'Hide remarks':'Remarks'}else{const o=r.classList.toggle('dopen');b.textContent=o?'Hide details':'Details'}}});
